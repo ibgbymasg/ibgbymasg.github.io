@@ -4,6 +4,7 @@ pagination:
   data: shownGames
   size: 1
   alias: game
+  addAllPagesToCollections: true
 permalink: "/games/{{ game.slug }}/"
 ogType: website
 eleventyComputed:
@@ -51,7 +52,7 @@ eleventyComputed:
       {%- for i in range(1, (game.screenshots or 5) + 1) %}
       <li>
         {%- if game.art and game.art.screenshots %}
-        <img src="/assets/img/games/{{ game.slug }}/screenshots/{{ i }}.jpg" alt="{{ game.name }} screenshot {{ i }}" loading="lazy" width="540" height="1170">
+        <img src="{{ game.art.screenshots[i - 1] }}" alt="{{ game.name }} screenshot {{ i }}" loading="lazy" width="540" height="960">
         {%- else %}
         <div class="ph ph--phone" role="img" aria-label="Screenshot {{ i }} placeholder"><span>Screenshot {{ i }}<br><small>1080×2340</small></span></div>
         {%- endif %}

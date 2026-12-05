@@ -4,6 +4,7 @@ pagination:
   data: games
   size: 1
   alias: game
+  addAllPagesToCollections: true
 permalink: "/privacy/{{ game.slug }}/"
 eleventyComputed:
   noindex: "{{ '' if (game.show and not game.privacyUrl) else 'yes' }}"
