@@ -1,0 +1,25 @@
+---
+layout: base.njk
+pagination:
+  data: games
+  size: 1
+  alias: game
+permalink: "/privacy/{{ game.slug }}/"
+eleventyComputed:
+  noindex: "{{ '' if (game.show and not game.privacyUrl) else 'yes' }}"
+  title: "{{ game.name }} privacy policy"
+  description: "How {{ game.name }} by IBG Studios handles your information."
+---
+{%- if game.privacyUrl %}
+<div class="wrap prose section">
+  <h1 class="display-l">{{ game.name }} privacy policy</h1>
+  <p>This policy has moved to <a href="{{ game.privacyUrl }}">{{ game.privacyUrl }}</a>.</p>
+  <meta http-equiv="refresh" content="0; url={{ game.privacyUrl }}">
+</div>
+{%- else %}
+<div class="wrap prose section">
+  <p class="eyebrow"><a href="/privacy/">Privacy</a></p>
+  <h1 class="display-l">{{ game.name }} privacy policy</h1>
+  {% include "privacy-game.njk" %}
+</div>
+{%- endif %}

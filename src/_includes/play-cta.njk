@@ -1,0 +1,10 @@
+{#- Google Play badge for a live game, "Coming soon" for the rest. Expects `game`. -#}
+{%- if game.status == "out" and game.playUrl -%}
+<a class="play-badge" href="{{ game.playUrl }}" rel="noopener">
+  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get {{ game.name }} on Google Play" width="180" height="70" loading="lazy">
+</a>
+{%- elif game.status == "out" -%}
+<span class="pill pill--todo">[Add Google Play link in games.json]</span>
+{%- else -%}
+<span class="pill pill--soon">Coming soon</span>
+{%- endif -%}

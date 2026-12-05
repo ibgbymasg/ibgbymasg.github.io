@@ -1,0 +1,10 @@
+{#- Image if the file exists in games.json, else a labelled placeholder.
+    Expects `game`, `kind` (key-art | icon), `label`, `ratio`. -#}
+{%- set src = game.art[kind] if game.art else null -%}
+{%- if src -%}
+<img class="art" src="{{ src }}" alt="{{ game.name }} {{ label }}" style="aspect-ratio: {{ ratio }}" loading="lazy">
+{%- else -%}
+<div class="ph" style="aspect-ratio: {{ ratio }}; --game: {{ game.accent }}" role="img" aria-label="{{ game.name }} {{ label }} coming soon">
+  <span>{{ game.name }}<br><small>{{ label }} placeholder</small></span>
+</div>
+{%- endif -%}

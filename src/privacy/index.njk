@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: Privacy
+description: How IBG Studios handles your information on this website, in our mailing list and in our games.
+---
+<div class="wrap prose section">
+  <h1 class="display-l">Privacy</h1>
+  <p class="fine">Last updated: {{ site.privacyLastUpdated }}</p>
+  <p>This page covers the IBG Studios website and our mailing list. Each game has its own policy, listed below, because each app collects different things.</p>
+
+  <h2>Game privacy policies</h2>
+  <ul>
+    {%- for game in games | shown %}
+    <li><a href="{{ game.privacyUrl or ('/privacy/' + game.slug + '/') }}">{{ game.name }}</a></li>
+    {%- endfor %}
+  </ul>
+
+  <h2>This website</h2>
+  <p>The site has no accounts, no ads and no tracking cookies. It is hosted on GitHub Pages, which, like any web host, records your IP address in its server logs for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. Fonts load from Google Fonts, which receives your IP address when the page loads. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Game trailers load from YouTube only when you press play.</p>
+
+  <h2>Mailing list</h2>
+  <p>If you sign up, we collect your email address and, if you tick the box, that you would like to beta test. We use them only to send you news of new games and beta invitations. We use <a href="https://www.brevo.com/legal/privacypolicy/" rel="noopener">Brevo</a> (Sendinblue SAS, France) to store the list and send the emails. Brevo may record whether an email was opened or a link was clicked, so we can see if our emails reach people.</p>
+  <p>You can leave at any time with the unsubscribe link in every email, or by writing to us. When you leave, we stop emailing you and delete your address from the list within 30 days.</p>
+
+  <h2>Your rights</h2>
+  <p>You can ask what we hold about you, ask us to correct or delete it, or withdraw consent, by writing to <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a>. We reply within 30 days.</p>
+
+  <h2>Children</h2>
+  <p>The mailing list is for people aged 13 and over. [CHECK: raise to 18 if you only want adult beta testers.]</p>
+
+  <h2>Contact</h2>
+  <p>IBG Studios, {{ site.location }} · <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a></p>
+</div>

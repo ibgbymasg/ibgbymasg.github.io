@@ -1,0 +1,265 @@
+[
+  {
+    "slug": "mithai-box",
+    "name": "Mithai Box",
+    "storeTitle": "Mithai Box: Sweet Merge Puzzle",
+    "show": true,
+    "featured": true,
+    "status": "out",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle",
+      "Merge"
+    ],
+    "accent": "#FF9F1C",
+    "oneLine": "Drop and merge sweets to pack each customer's box.",
+    "about": "Drop sweets into the box and merge matching ones into something finer. Every customer wants a different box, and the halwai's counter keeps filling. Short, calm rounds you can play with one thumb.",
+    "features": [
+      "Drop, merge and pack sweets inspired by the Indian halwai",
+      "Short rounds made for one thumb and a few calm minutes",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and one purchase turns off the ads between levels"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "Uses Google Analytics for Firebase and Google Play Games. See the full policy."
+    },
+    "privacyUrl": "/mithai-box/privacy.html"
+  },
+  {
+    "slug": "dabba-jam",
+    "name": "Dabba Jam",
+    "storeTitle": "Dabba Jam: [store descriptor]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle",
+      "Sort"
+    ],
+    "accent": "#FFD23F",
+    "oneLine": "Sort and unjam stacked tiffins.",
+    "about": "Mumbai's dabbawalas carry thousands of tiffins a day, and every one reaches the right desk. Sort the stacked dabbas, clear the jam and send each one on its way.",
+    "features": [
+      "Sort and unjam stacked tiffins, one tidy move at a time",
+      "Inspired by Mumbai's dabbawalas",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "unbuild-3d",
+    "name": "Unbuild 3D",
+    "storeTitle": "Unbuild 3D",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle",
+      "3D"
+    ],
+    "accent": "#8B7FFF",
+    "oneLine": "Slide blocks out of a 3D sculpture to reveal its core.",
+    "about": "Turn the sculpture, find the block that is free, and slide it out. Piece by piece, shipping containers, auto-rickshaws and other vehicles come apart until only the core is left.",
+    "features": [
+      "Slide blocks out of 3D sculptures in the right order",
+      "Rounds built around auto-rickshaws, shipping containers and more",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "manjha",
+    "name": "Manjha",
+    "storeTitle": "Manjha: Kite Untangle Puzzle",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle",
+      "Untangle"
+    ],
+    "accent": "#FF4F8B",
+    "oneLine": "Lift kite strings in the right order to free them.",
+    "about": "Manjha is the sharp string of a fighter kite. Untangle the kites and clear the sky, one string at a time, across India's kite-flying cities.",
+    "features": [
+      "300 hand-made puzzles",
+      "Kite cities from across India",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "ink-and-indigo",
+    "name": "Ink & Indigo",
+    "storeTitle": "[store title, 30 characters or fewer]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle",
+      "Match"
+    ],
+    "accent": "#8B7FFF",
+    "oneLine": "Match carved printing blocks to stamp cloth.",
+    "about": "Carved wooden blocks, deep indigo ink and a length of plain cloth. Match each block to its place and stamp the pattern into being.",
+    "features": [
+      "Match carved blocks to print patterned cloth",
+      "Inspired by India's block printing and textile traditions",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "megh",
+    "name": "Megh",
+    "storeTitle": "Megh: [store descriptor]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle"
+    ],
+    "accent": "#19C6B4",
+    "oneLine": "Guide a rain cloud to water a little village.",
+    "about": "Megh means cloud. Guide one small rain cloud over a diorama village and bring the monsoon to every field, pond and rooftop garden.",
+    "features": [
+      "Guide a rain cloud across hand-built diorama villages",
+      "Inspired by the monsoon",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "akshar-logic",
+    "name": "Akshar Logic",
+    "storeTitle": "Akshar Logic: [store descriptor]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Learning",
+    "tags": [
+      "Learning",
+      "Word"
+    ],
+    "accent": "#FFD23F",
+    "signoff": "by IBG Studios",
+    "oneLine": "Letter puzzles and word games from India's scripts.",
+    "about": "Akshar means letter. Solve letter puzzles and word games that draw on India's languages and scripts.",
+    "features": [
+      "Letter puzzles and word games",
+      "Inspired by India's languages and scripts",
+      "Smooth on mid-range Android phones",
+      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+    ],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "babbar-boss",
+    "name": "Babbar Boss",
+    "storeTitle": "[working title]",
+    "show": false,
+    "status": "soon",
+    "shelf": "Sims",
+    "tags": [
+      "Sim"
+    ],
+    "accent": "#FF9F1C",
+    "oneLine": "[one line, once the name is final]",
+    "about": "[About text, once the name is final]",
+    "features": [],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    }
+  },
+  {
+    "slug": "examly-bangla",
+    "name": "Examly Bangla",
+    "storeTitle": "Examly Bangla",
+    "show": false,
+    "status": "soon",
+    "shelf": "Learning",
+    "tags": [
+      "Learning",
+      "Exam prep"
+    ],
+    "accent": "#19C6B4",
+    "signoff": "by IBG Studios",
+    "oneLine": "Prepare for West Bengal exams.",
+    "about": "Practice for WBPSC and WBCS exams.",
+    "features": [],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]",
+      "accounts": "[CHECK: does the app have sign-in or store progress on a server?]"
+    }
+  }
+]

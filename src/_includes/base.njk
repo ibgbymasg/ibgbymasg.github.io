@@ -1,0 +1,87 @@
+{%- set pageTitle = (title + " · " + site.name) if title else (site.name + " · " + site.tagline) -%}
+{%- set pageDesc = description or site.description -%}
+{%- set pageImage = (ogImage or site.socialImage) | absUrl(site.url) -%}
+{%- set pageUrl = page.url | absUrl(site.url) -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ pageDesc }}">
+  <link rel="canonical" href="{{ pageUrl }}">
+  {%- if noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  <meta name="theme-color" content="#0F0E1F">
+  <link rel="icon" href="/assets/img/brand/ibg-emblem-color.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+
+  <!-- Share previews: WhatsApp, Facebook, LinkedIn (OpenGraph) and X (Twitter Card) -->
+  <meta property="og:type" content="{{ ogType or 'website' }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ title or site.name }}">
+  <meta property="og:description" content="{{ pageDesc }}">
+  <meta property="og:url" content="{{ pageUrl }}">
+  <meta property="og:image" content="{{ pageImage }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ ogImageAlt or (site.name + ', ' + site.tagline) }}">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title or site.name }}">
+  <meta name="twitter:description" content="{{ pageDesc }}">
+  <meta name="twitter:image" content="{{ pageImage }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/assets/css/design-tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  {%- if jsonld %}
+  <script type="application/ld+json">{{ jsonld | dump | safe }}</script>
+  {%- endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="{{ site.name }} home">
+        <img src="/assets/img/brand/ibg-emblem-color.svg" alt="" width="40" height="40">
+        <span>{{ site.name }}</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/#games">Games</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/press-kit/">Press kit</a></li>
+          <li><a href="/support/">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <img src="/assets/img/brand/ibg-emblem-color.svg" alt="" width="32" height="32">
+        <span>© {{ "" | year }} {{ site.name }} · {{ site.tagline }}</span>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="/press-kit/">Press kit</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/support/">Support</a></li>
+          {%- if site.playDeveloperUrl %}
+          <li><a href="{{ site.playDeveloperUrl }}" rel="noopener">Google Play</a></li>
+          {%- endif %}
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

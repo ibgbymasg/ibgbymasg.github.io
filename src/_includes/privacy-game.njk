@@ -1,0 +1,61 @@
+{#- Privacy policy body for one app. Expects `game` and `site`.
+    Lines marked [CHECK] must be confirmed against what the app really does
+    and against its Data safety form in Play Console before publishing. -#}
+<p class="fine">Last updated: {{ site.privacyLastUpdated }}</p>
+
+<p>This policy explains what information <strong>{{ game.name }}</strong> ("the app") collects, why, and the choices you have. The app is made by IBG Studios, {{ site.location }} ("we"). If you have a question, write to <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a>.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>We do not ask for your name, email or phone number to play.</li>
+  <li>{% if game.privacy.admob %}The app shows ads through Google AdMob. AdMob uses your device's advertising ID and some device information to show and measure ads.{% else %}The app does not show ads.{% endif %}</li>
+  <li>{% if game.privacy.playBilling %}Purchases, such as Remove Ads, are handled by Google Play. We never see your card or payment details.{% else %}The app has no purchases.{% endif %}</li>
+  <li>Your game progress is saved on your phone.{% if game.privacy.accounts %} {{ game.privacy.accounts }}{% endif %}</li>
+  <li>We do not sell your personal information.</li>
+</ul>
+
+<h2>Information the app collects</h2>
+{%- if game.privacy.admob %}
+<h3>Advertising (Google AdMob)</h3>
+<p>The app uses Google AdMob, a service of Google LLC, to show ads. Rewarded ads are always your choice. To show and measure ads, AdMob may collect and process:</p>
+<ul>
+  <li>your device's advertising ID (Android Advertising ID),</li>
+  <li>your IP address, which gives an approximate location,</li>
+  <li>device and app information, such as device model, operating system version, language and app version,</li>
+  <li>how you interact with ads, such as views and taps.</li>
+</ul>
+<p>Google's use of this information is described in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a> and in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<p><strong>Your choices.</strong> You can reset your advertising ID or opt out of personalised ads in your phone's settings (Settings › Google › Ads, or Settings › Privacy › Ads, depending on your phone). If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before personalised ads are shown, and you can change that choice later in the app's Settings. [CHECK: the app uses Google's consent message (UMP) and has a "Privacy options" entry in Settings.] Buying Remove Ads stops ads in the app.</p>
+{%- endif %}
+
+{%- if game.privacy.playBilling %}
+<h3>Purchases (Google Play Billing)</h3>
+<p>In-app purchases are processed by Google Play under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>. We receive only a confirmation of what was bought, so the app can unlock it. We do not receive your payment details.</p>
+{%- endif %}
+
+<h3>Crash reports and app performance</h3>
+<p>{{ game.privacy.crashReports }} To fix bugs, the app may send crash reports that include device model, operating system version, app version and the technical details of the crash. These reports do not include your name or contact details.</p>
+
+<h3>Information stored on your phone</h3>
+<p>Your progress, settings and purchases-unlocked state are stored on your phone. Uninstalling the app deletes them.</p>
+
+<h3>If you email us</h3>
+<p>If you write to support, we receive your email address and whatever you choose to send. We use it only to answer you, and we delete support emails within 24 months.</p>
+
+<h2>Children</h2>
+<p>{{ game.name }} is made for a general audience and is not directed at children under 13. [CHECK: matches the target age you set in Play Console. If any target age group is under 13, the app must follow Google Play's Families policy and use only Families-certified ad settings, and this section must be rewritten.] If you believe a child has given us personal information, write to us and we will delete it.</p>
+
+<h2>Sharing</h2>
+<p>We share information only with the service providers named above, which process it to run the app, and when the law requires it. We do not sell personal information.</p>
+
+<h2>Security and retention</h2>
+<p>Data sent from the app is encrypted in transit. Service providers keep data under their own retention policies; for example, Google's are described in the Google Privacy Policy.</p>
+
+<h2>Your rights and deleting your data</h2>
+<p>You can ask us what information we hold about you, or ask us to delete it, by writing to <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a> with the subject "Data request: {{ game.name }}". We will reply within 30 days. Because the app has no accounts, uninstalling it removes the data stored on your phone, and resetting your advertising ID breaks the link to past ad data.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update this page and the date at the top.</p>
+
+<h2>Contact</h2>
+<p>IBG Studios · <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a></p>

@@ -1,0 +1,13 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- set hidden = [] %}{% for g in games %}{% if not g.show %}{% set hidden = (hidden.push("/privacy/" + g.slug + "/"), hidden) %}{% endif %}{% endfor %}
+{%- for p in collections.all %}
+  {%- if p.url and p.url != "/404.html" and not (p.url in hidden) %}
+  <url><loc>{{ p.url | absUrl(site.url) }}</loc></url>
+  {%- endif %}
+{%- endfor %}
+</urlset>

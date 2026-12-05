@@ -1,0 +1,91 @@
+---
+layout: base.njk
+pagination:
+  data: shownGames
+  size: 1
+  alias: game
+permalink: "/games/{{ game.slug }}/"
+ogType: website
+eleventyComputed:
+  title: "{{ game.name }}"
+  description: "{{ game.oneLine }} {{ game.signoff or 'An IBG Studios game' }}."
+  ogImage: "/assets/img/games/{{ game.slug }}/og.png"
+  ogImageAlt: "{{ game.name }} key art"
+---
+<article style="--game: {{ game.accent }}">
+  <section class="game-hero">
+    <div class="game-hero-art">
+      {%- set kind = "banner" %}{% set label = "hero banner" %}{% set ratio = "21 / 9" %}
+      {% include "art.njk" %}
+    </div>
+    <div class="wrap game-hero-body">
+      {%- set kind = "icon" %}{% set label = "icon" %}{% set ratio = "1 / 1" %}
+      <div class="icon-slot icon-slot--lg">{% include "art.njk" %}</div>
+      <div class="game-hero-copy">
+        <p class="eyebrow">{{ game.shelf }} · {% if game.status == "out" %}Out now{% else %}Coming soon{% endif %}</p>
+        <h1 class="display-xl">{{ game.name }}</h1>
+        <p class="lead">{{ game.oneLine }}</p>
+        <div class="actions">{% include "play-cta.njk" %}</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="trailer-title">
+    <h2 id="trailer-title" class="display-m">Trailer</h2>
+    {%- if game.youtubeId %}
+    <div class="video" data-youtube="{{ game.youtubeId }}">
+      <button type="button" class="video-play" aria-label="Play the {{ game.name }} trailer">
+        <img src="https://i.ytimg.com/vi/{{ game.youtubeId }}/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+      </button>
+    </div>
+    <p class="fine">The video loads from YouTube when you press play.</p>
+    {%- else %}
+    <div class="ph" style="aspect-ratio: 16 / 9" role="img" aria-label="{{ game.name }} trailer coming soon"><span>{{ game.name }}<br><small>Gameplay trailer placeholder (add youtubeId in games.json)</small></span></div>
+    {%- endif %}
+  </section>
+
+  <section class="wrap section" aria-labelledby="shots-title">
+    <h2 id="shots-title" class="display-m">Screenshots</h2>
+    <ul class="shots" tabindex="0" aria-label="{{ game.name }} screenshots, scroll sideways">
+      {%- for i in range(1, (game.screenshots or 5) + 1) %}
+      <li>
+        {%- if game.art and game.art.screenshots %}
+        <img src="/assets/img/games/{{ game.slug }}/screenshots/{{ i }}.jpg" alt="{{ game.name }} screenshot {{ i }}" loading="lazy" width="540" height="1170">
+        {%- else %}
+        <div class="ph ph--phone" role="img" aria-label="Screenshot {{ i }} placeholder"><span>Screenshot {{ i }}<br><small>1080×2340</small></span></div>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section class="wrap section game-about" aria-labelledby="about-game-title">
+    <div>
+      <h2 id="about-game-title" class="display-m">About the game</h2>
+      <p class="lead">{{ game.about }}</p>
+      <p class="signoff">{{ game.signoff or "An IBG Studios game" }}</p>
+    </div>
+    {%- if game.features.length %}
+    <div class="card">
+      <h3 class="title">Key features</h3>
+      <ul class="features">
+        {%- for f in game.features %}<li>{{ f }}</li>{% endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+  </section>
+
+  <section class="wrap section">
+    <div class="band game-foot">
+      <div>
+        <h2 class="title">{% if game.status == "out" %}Play {{ game.name }}{% else %}Hear when {{ game.name }} is out{% endif %}</h2>
+        <p class="muted">{% if game.status == "out" %}Play at your own pace. Rewarded ads are always your choice, and one purchase removes the ads between levels.{% else %}Join the mailing list and we'll send one short email on launch day.{% endif %}</p>
+      </div>
+      <div class="actions">
+        {%- if game.status == "out" %}{% include "play-cta.njk" %}{% else %}<a class="btn btn--primary" href="/#signup">Get new-game news</a>{% endif %}
+      </div>
+    </div>
+    <p class="fine game-links"><a href="{{ game.privacyUrl or ('/privacy/' + game.slug + '/') }}">{{ game.name }} privacy policy</a> · <a href="/support/">Support</a> · <a href="/press-kit/#{{ game.slug }}">Press assets</a></p>
+  </section>
+</article>

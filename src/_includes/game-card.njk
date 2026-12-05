@@ -1,0 +1,10 @@
+<li class="card game-card" data-status="{{ game.status }}" style="--game: {{ game.accent }}">
+  <a class="card-link" href="/games/{{ game.slug }}/" aria-label="{{ game.name }}: game page">
+    {%- set kind = "key-art" %}{% set label = "key art" %}{% set ratio = "4 / 3" %}
+    {% include "art.njk" %}
+  </a>
+  <h3 class="card-title"><a href="/games/{{ game.slug }}/">{{ game.name }}</a></h3>
+  <p class="muted">{{ game.oneLine }}</p>
+  <ul class="tags" aria-label="Tags">{% for t in game.tags %}<li class="tag">{{ t }}</li>{% endfor %}</ul>
+  <div class="card-cta">{% include "play-cta.njk" %}</div>
+</li>
