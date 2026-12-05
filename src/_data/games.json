@@ -20,8 +20,8 @@
       "Smooth on mid-range Android phones",
       "Rewarded ads are always your choice, and one purchase turns off the ads between levels"
     ],
-    "playUrl": "",
-    "packageId": "",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.mithaibox.game",
+    "packageId": "com.mithaibox.game",
     "youtubeId": "",
     "screenshots": 5,
     "privacy": {
@@ -34,9 +34,9 @@
   {
     "slug": "dabba-jam",
     "name": "Dabba Jam",
-    "storeTitle": "Dabba Jam: [store descriptor]",
+    "storeTitle": "Dabba Jam: Lunchbox Puzzle",
     "show": true,
-    "status": "soon",
+    "status": "out",
     "shelf": "Puzzle",
     "tags": [
       "Puzzle",
@@ -51,8 +51,8 @@
       "Smooth on mid-range Android phones",
       "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
     ],
-    "playUrl": "",
-    "packageId": "",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.dabbajam",
+    "packageId": "com.ibgstudios.dabbajam",
     "youtubeId": "",
     "screenshots": 5,
     "privacy": {
@@ -64,9 +64,9 @@
   {
     "slug": "unbuild-3d",
     "name": "Unbuild 3D",
-    "storeTitle": "Unbuild 3D",
+    "storeTitle": "Unbuild 3D: Tap Block Puzzle",
     "show": true,
-    "status": "soon",
+    "status": "out",
     "shelf": "Puzzle",
     "tags": [
       "Puzzle",
@@ -81,8 +81,8 @@
       "Smooth on mid-range Android phones",
       "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
     ],
-    "playUrl": "",
-    "packageId": "",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.unbuild3d",
+    "packageId": "com.ibgstudios.unbuild3d",
     "youtubeId": "",
     "screenshots": 5,
     "privacy": {
@@ -112,7 +112,7 @@
       "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
     ],
     "playUrl": "",
-    "packageId": "",
+    "packageId": "com.ibgstudios.manjha",
     "youtubeId": "",
     "screenshots": 5,
     "privacy": {
