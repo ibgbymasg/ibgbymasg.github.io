@@ -23,13 +23,29 @@
     "playUrl": "https://play.google.com/store/apps/details?id=com.mithaibox.game",
     "packageId": "com.mithaibox.game",
     "youtubeId": "",
-    "screenshots": 5,
+    "screenshots": 8,
     "privacy": {
       "admob": true,
       "playBilling": true,
       "crashReports": "Uses Google Analytics for Firebase and Google Play Games. See the full policy."
     },
-    "privacyUrl": "/mithai-box/privacy.html"
+    "privacyUrl": "/mithai-box/privacy.html",
+    "art": {
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaAEtrzzonzmnMBhXbgWa_uFf_2Db8dFHCt58K-jnXzkVSSPct2a-d2D8-wtiQWBkAVvJZDYRRcQlfOOAP-XYwv1cx1_Xk=s256",
+      "key-art": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJiUw3RGCbBvCmg9oHZeZ12m9HoCav1gSHJWH3dY8hb7B4i6GkjXV7HmKF0sgkFEbZ-GgVMYScSBqFf_lcaZ-qstob9Y=w1200",
+      "banner": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJiUw3RGCbBvCmg9oHZeZ12m9HoCav1gSHJWH3dY8hb7B4i6GkjXV7HmKF0sgkFEbZ-GgVMYScSBqFf_lcaZ-qstob9Y=w2048",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaPzFucl7-xcRdHBwWI1hMlO3wCv6vpyf9Z2lJ4JscjKQ1ti1Cn_RSjBvBA_YT77GCGTl5t3PsA5no8ge3DzK3HdmXJgg=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZL_uIhszpxEmHQAl4RksxI9ZhZqAHa3prEor9XuDZBY0byzD9DAECDz2TT0H0PNVA792RYhOEnyvtJMhl68oujO50org=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbAu1GUkyv0Euy9WRN_Y9VZEwqpw4lVPdMgfxVFk-PZYkHPA8Pb5o6Q3t5tVogpjReMj6DUKOIrvxoEsnIKSbG6DQwku0g=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaPv3SAtP4KppTWcgKHPpX04jGAZBJsylljvyEIYT6uUkPgIm8cCZwXZcUpJfmyK6SyNnSROS4Zm5TH0gDe0l4l0L7hhB0=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbPDG6-UHaP4WRjv7B77TGJjQapHiSoMRI6BBJGYFJxl1YZINYxYv6xZs2v7sfCihtu1KHXNBhbOuG3O52w0dOxpB2maQ=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ2oYGTZsaKR4euvY4FXMi82eRw2CIAJrVXg95bLk9jHjzrNIfbHljzmKO_Y_qGD7sQurw7710k2m91R9S5dk0dtnQaanQ=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb2xrGRCYHNQkM2aY5qX01RhhJyip4KKHIivdDW-v8euA4zCkcX1tYygZ71K7bjdtdhkcvopnVAsaCjWmpXL-GgjoRWcw=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYWOYkIBHwB-q6DyT6mhY8hM0dPMTMxJHH5L4d8Kygb4nVAdYzB-NrCztjdJNvP8fiFE8ATozJeTBoHM79Fsj_KkupOUt9P=w540"
+      ]
+    },
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
   },
   {
     "slug": "dabba-jam",
@@ -54,13 +70,29 @@
     "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.dabbajam",
     "packageId": "com.ibgstudios.dabbajam",
     "youtubeId": "",
-    "screenshots": 5,
+    "screenshots": 8,
     "privacy": {
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
     },
-    "privacyUrl": "https://sites.google.com/view/dabba-jam/home"
+    "privacyUrl": "https://sites.google.com/view/dabba-jam/home",
+    "art": {
+      "icon": "https://play-lh.googleusercontent.com/YR8wvewzesZaLOzW9cXUhI0C51FLu2gBU7CeAdWQcN9V3jE6cp-KoP_c4UmpyBwMqb1NYyhxVtgzSl6bbhgxMA=s256",
+      "key-art": "https://play-lh.googleusercontent.com/Swu_M9lyzJs2OMEmOTSPpCmYSS5cu6emZ51DISndUxUxHtHPMrUOfgJeU6ywkCjH-AVw9FbnJ7bz5vq7YnqChJQ=w1200",
+      "banner": "https://play-lh.googleusercontent.com/Swu_M9lyzJs2OMEmOTSPpCmYSS5cu6emZ51DISndUxUxHtHPMrUOfgJeU6ywkCjH-AVw9FbnJ7bz5vq7YnqChJQ=w2048",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/DEJH7_C4XG7CUVqidzGtOnp-UqViKAOX9VCBSoHOhL5CRNcp8usOel4P5i3P9ayyjG7vf_hQDv11gf6UeuA6=w540",
+        "https://play-lh.googleusercontent.com/sHOLmISUNEO_1fSmiLvevP6FUrkA7Yz25KRK9T7cbgVruLH0ng2RJTn2hV383dwEegnys6Z62UV9_TzZyj5ZJfc=w540",
+        "https://play-lh.googleusercontent.com/Id10UOuKhKwVkVStTwfEvrlaCDBNzgDYnYjtPTOo0WL1ZF9_flpK-u1IB1cqC2pDfG_hdtWOny7bCD_To0HmgQ=w540",
+        "https://play-lh.googleusercontent.com/bEHdTJVggg_s4DqGccVYg94-PIqWrglaKs7zBynNolaT7Uu_hzWp2R5AVvAdbZBD2kB5vRdCx50j4rta-Tc1TL4=w540",
+        "https://play-lh.googleusercontent.com/rkhh6IgJRdPesAz79OlJKfxJg6I54pQERW--rUen30u-7D4sjk9sL5n3pzWxLSnWkzAQcBM6IMQ74C-26d4dGvs=w540",
+        "https://play-lh.googleusercontent.com/raSKIrhlpkVsaTDkeAJRgkZVaMr-z0yijo2-y_7zyx3MIBo3ICxQeVFpxUwjvtpgiZoBwhAKHO4gv_cqHRR7E1Y=w540",
+        "https://play-lh.googleusercontent.com/K5Kdm3w-btcKnsixvBGefsBNAlchjYiceW9nYrQDT08A4w4PwHnBOYRkQHlZ-RqhBo8FXZHRiEUetd1pdSTz_w=w540",
+        "https://play-lh.googleusercontent.com/CWMmbFx-ON9eqY5MTwnudxHtjT_Wtr3p0Hi8xuk3nW9Yp1QsRwi8jmwpF6IKV5T5vtASqfbnnb_nUl_3FVrM2Go=w540"
+      ]
+    },
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
   },
   {
     "slug": "unbuild-3d",
@@ -85,13 +117,27 @@
     "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.unbuild3d",
     "packageId": "com.ibgstudios.unbuild3d",
     "youtubeId": "",
-    "screenshots": 5,
+    "screenshots": 6,
     "privacy": {
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
     },
-    "privacyUrl": "https://sites.google.com/view/unbuild-3d"
+    "privacyUrl": "https://sites.google.com/view/unbuild-3d",
+    "art": {
+      "icon": "https://play-lh.googleusercontent.com/j8f_Slluq62LBPkEs4OGolvun-yaUDnNvUVzsmTbq0d4SrnZ8qfhIjIJtaCttKtfvb6TY8dYB0KiUCZkq77A=s256",
+      "key-art": "https://play-lh.googleusercontent.com/Hv86b44OO3fRZXxmZWmAStBU6lM6lFSn9m4b8UIYdL_JrwJF-jNL0w_X5Iy1FQhb0wEjmaD58xJF5icQeuxB3A=w1200",
+      "banner": "https://play-lh.googleusercontent.com/Hv86b44OO3fRZXxmZWmAStBU6lM6lFSn9m4b8UIYdL_JrwJF-jNL0w_X5Iy1FQhb0wEjmaD58xJF5icQeuxB3A=w2048",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbyMYocKzmoMwDf9zJz1yeQSc9dnr2uHwtfNh3D_FFEpBXretwijXwu_-s8RgXiI8Tw4QAg_GzZ091dyPcINy24y6A-yQ=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYLPcQXX4q4etULZQleBpNYFRN141TKWhl7gtjSkKEkcGARIPD-UBa8_BibJrfsFStQr9FGETSZvvV51rQ9DCrjUdNgrQ=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha1awGBktcdUVi-TJ-G0UmJ9U183Snz27OhGVZcdzKyjpuTRVPNZvVGjxnkGYyng6GHRHH8Tmgoy8GFreJrpNpN03Wr1wf4=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZpevcX4fKnRoLE14-BkzipQtRf9ZjVmyLSYKH3AYmk7TiuDOSBrv7t33dl734Ihc6J6nvJfO7LO2_fp7CG9d8kx_YN_m4=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYb0jU5oDoXM9vGw4KpWiFFjPLSSzgz0grkadPeLwFXX0TZZqU0I2A77eNEscSvUfD4me8lxVo1o19TzQcmxgVC09iiAw8=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbE83BBcg87STmKLKvZlwwQ1Yd3Y4w_rXUK_lNv7G0OKC69P7flg83d2sYyaqPVEeYIOZRvynr3tXFUGuKZzQhOOd4LI30=w540"
+      ]
+    },
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
   },
   {
     "slug": "manjha",

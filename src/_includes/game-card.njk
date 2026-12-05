@@ -1,6 +1,6 @@
 <li class="card game-card" data-status="{{ game.status }}" style="--game: {{ game.accent }}">
   <a class="card-link" href="/games/{{ game.slug }}/" aria-label="{{ game.name }}: game page">
-    {%- set kind = "key-art" %}{% set label = "key art" %}{% set ratio = "4 / 3" %}
+    {%- set kind = "key-art" %}{% set label = "key art" %}{% set ratio = "1024 / 500" %}
     {% include "art.njk" %}
   </a>
   <h3 class="card-title"><a href="/games/{{ game.slug }}/">{{ game.name }}</a></h3>
