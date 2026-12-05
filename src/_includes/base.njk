@@ -14,11 +14,10 @@
   <meta name="robots" content="noindex">
   {%- endif %}
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#0F0E1F" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#FFF7ED" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F0E1F">
   <script>
-    /* Apply the saved theme before the page paints (no flash). No choice saved = follow the device. */
-    try { var t = localStorage.getItem("ibg-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+    /* Apply the saved theme before the page paints (no flash). Dark unless the visitor chose light. */
+    try { var t = localStorage.getItem("ibg-theme"); if (t === "light" || t === "dark") { document.documentElement.dataset.theme = t; if (t === "light") document.querySelector('meta[name="theme-color"]').setAttribute("content", "#FFF7ED"); } } catch (e) {}
   </script>
   <link rel="icon" href="/assets/img/brand/ibg-emblem-color.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
@@ -64,8 +63,8 @@
         </ul>
       </nav>
       <button type="button" class="theme-toggle" aria-label="Switch to light theme" title="Switch theme" hidden>
-        <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
       </button>
     </div>
   </header>

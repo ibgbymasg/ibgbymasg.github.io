@@ -1,11 +1,10 @@
 // IBG Studios website: theme switch, games filter, sign-up form and click-to-load trailers. No framework.
 (() => {
-  // Theme switch: dark <-> light. Saved in this browser; with nothing saved the device setting decides.
+  // Theme switch: dark (default) <-> light. The choice is saved in this browser.
   const toggle = document.querySelector(".theme-toggle");
   if (toggle) {
     const root = document.documentElement;
-    const media = window.matchMedia("(prefers-color-scheme: light)");
-    const current = () => root.dataset.theme || (media.matches ? "light" : "dark");
+    const current = () => root.dataset.theme || "dark";
     const paint = () => {
       const now = current();
       toggle.dataset.current = now;
@@ -13,10 +12,10 @@
     };
     toggle.hidden = false;
     paint();
-    media.addEventListener("change", paint);
     toggle.addEventListener("click", () => {
       const next = current() === "light" ? "dark" : "light";
       root.dataset.theme = next;
+      document.querySelector('meta[name="theme-color"]').setAttribute("content", next === "light" ? "#FFF7ED" : "#0F0E1F");
       try { localStorage.setItem("ibg-theme", next); } catch (e) {}
       paint();
     });
