@@ -8,7 +8,7 @@
   "playDeveloperUrl": "",
   "_playDeveloperUrl_note": "Your Google Play developer page, e.g. https://play.google.com/store/apps/dev?id=1234567890. Leave empty to hide the link.",
   "brevo": {
-    "formAction": "",
+    "formAction": "https://dc03839c.sibforms.com/serve/MUIFAL8uVQzxnqzqpDGgAqJ-iQLeNiVTrxyy225paQsLngi8dlQKPpPEfcDDqx9Jbp-KMyQQ4v0SFCrCPHDwpCdZUlqZV1DMJf7cL4Qxut8ni8PMOihTPBam2zfzjNpVJ-W1R53c-ZQe73C79p9ozT1jKWvD36dx5qsjlPSqepriB6NppwFWiMO1CbH7hg52LzlbfqS2zpHk_4z-EA==",
     "_note": "Paste the form action URL from Brevo (Contacts > Forms > your form > Share > HTML code: the action=\"...\" value, it looks like https://xxxx.sibforms.com/serve/XXXX). Leave empty and the form shows as 'opening soon'.",
     "betaAttribute": "BETA_TESTER"
   },

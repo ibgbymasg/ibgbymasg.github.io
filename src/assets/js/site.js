@@ -1,4 +1,4 @@
-// IBG Studios website: games filter and click-to-load trailers. No framework.
+// IBG Studios website: games filter, sign-up form and click-to-load trailers. No framework.
 (() => {
   // Games filter (homepage)
   const grid = document.getElementById("game-grid");
@@ -17,6 +17,37 @@
       if (empty) empty.hidden = visible > 0;
     });
   });
+
+  // Sign-up form: send to Brevo in the background and show the answer here.
+  // If the background send fails (old browser, blocked request), the form posts normally.
+  const form = document.querySelector(".signup-form[action]");
+  if (form && window.fetch) {
+    const status = form.querySelector(".signup-status");
+    const btn = form.querySelector('button[type="submit"]');
+    const say = (msg, ok) => {
+      status.textContent = msg;
+      status.hidden = false;
+      status.classList.toggle("is-error", !ok);
+    };
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      btn.disabled = true;
+      try {
+        const res = await fetch(form.action + "?isAjax=1", { method: "POST", body: new FormData(form) });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.success !== false) {
+          form.reset();
+          say("Almost done. Check your inbox and tap the link to confirm.", true);
+        } else {
+          say("That didn't go through. Please check your email address and try again.", false);
+        }
+      } catch (err) {
+        form.submit();
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
 
   // YouTube trailers load only when pressed (keeps pages fast, no YouTube cookies until then)
   document.querySelectorAll(".video[data-youtube]").forEach((box) => {

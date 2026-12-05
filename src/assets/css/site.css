@@ -206,3 +206,5 @@ ul { margin: 0; padding: 0; }
 .prose li { margin-bottom: var(--ibg-space-2); }
 .prose .lead { margin-bottom: var(--ibg-space-4); }
 .card-link, .featured a[aria-hidden] { text-decoration: none; }
+.signup-status { font: var(--ibg-text-body); color: var(--ibg-state-success); }
+.signup-status.is-error { color: var(--ibg-state-error); }

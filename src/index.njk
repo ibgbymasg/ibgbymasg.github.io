@@ -93,12 +93,13 @@ jsonld:
         <button class="btn btn--primary" type="submit"{% if not site.brevo.formAction %} disabled{% endif %}>Sign up</button>
       </div>
       <label class="check">
-        <input type="checkbox" name="{{ site.brevo.betaAttribute }}" value="true"{% if not site.brevo.formAction %} disabled{% endif %}>
+        <input type="checkbox" name="{{ site.brevo.betaAttribute }}" value="1"{% if not site.brevo.formAction %} disabled{% endif %}>
         <span>I'd like to beta test new games before release</span>
       </label>
       <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="locale" value="en">
       <p class="fine">By signing up you agree to our <a href="/privacy/">privacy policy</a>. We use Brevo to send these emails.</p>
+      <p class="signup-status" role="status" aria-live="polite" hidden></p>
       {%- if not site.brevo.formAction %}
       <p class="fine" id="signup-soon">Sign-ups open soon.</p>
       {%- endif %}
