@@ -151,23 +151,41 @@
       "Untangle"
     ],
     "accent": "#FF4F8B",
-    "oneLine": "Lift kite strings in the right order to free them.",
-    "about": "Manjha is the sharp string of a fighter kite. Untangle the kites and clear the sky, one string at a time, across India's kite-flying cities.",
+    "oneLine": "Tap the top string and set the kites free.",
+    "about": "Tap the string lying on top and watch it zip away. Free every tangled line and the kites rise over the rooftops. Manjha is a calm untangle puzzle with one fair rule: a string lifts only when nothing lies over it.",
     "features": [
-      "300 hand-made puzzles",
-      "Kite cities from across India",
-      "Smooth on mid-range Android phones",
-      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+      "300 untangle puzzles across 12 kite cities, from Purani Dilli to Udaipur",
+      "No luck and no hidden pieces: every board is solved by looking",
+      "The Daily Knot, a fresh logic puzzle every day",
+      "Plays offline, with no energy, no lives and no account",
+      "Ads for a revive are your choice, Remove Ads is a one-time purchase, and kite packs never help you win"
     ],
     "playUrl": "",
     "packageId": "com.ibgstudios.manjha",
     "youtubeId": "",
-    "screenshots": 5,
+    "screenshots": 8,
     "privacy": {
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
-    }
+    },
+    "privacyUrl": "https://sites.google.com/view/manjha-kite-untangle-puzzle",
+    "art": {
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphasTHAheo_67QdXKW79KgneJwR700B8Bhb-xwkb9qNWrRNtHoG7kKGL5BVlPLApifD7-ytjBF3M18ytQxTS4XwzhhQovy1s=s256",
+      "key-art": "https://play-lh.googleusercontent.com/pcsb/AEecphYWmP5sWLj0pkpmoHca5b5877OmvsrpxYwC4jR-G_VU8-8gRfgCqgt1IUmdpeKCJVHy2LrFiyrVt6DYukVz2_4dfLM20Q=w1200",
+      "banner": "https://play-lh.googleusercontent.com/pcsb/AEecphYWmP5sWLj0pkpmoHca5b5877OmvsrpxYwC4jR-G_VU8-8gRfgCqgt1IUmdpeKCJVHy2LrFiyrVt6DYukVz2_4dfLM20Q=w2048",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYgIQe1TieCpb9BaanN7LBcxQ8Afvf1Z4F01iLnrggGzdrEMJ-CKfKxWOXlu1-RsBFUJxLC5lziyAZTabFNXpNP9nmlODA=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbANsDAYyuZf2xculSr0omsk_5BAjEW6VW8UYUU9Pz4tNWkb-xpm7ImFhPfFqXZhAAtGAfkMhUEMQso3tRX3K3vEAGW3IDg=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha7whJ2ObNPvY-qJ8aKvy4I8vlUXPZPWuD0eBCuYrEfX5C9FqKfy4SXIO8aP7EaMSYKGmK29JxXWBGZp-CSEVsI9NxbPSg5=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ7mhPy-LGRYx_sk4AcbIC2opCvhTC6lS4f_jaKrWDrygBrCOQtVfgDbxFshBKIS21ZbmooGZFO9KaCtJHMzTr0mMQsIw=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY9tKZg7OyWXlS_pyJr2RPaGvVciq9xymw6N5t8uLbKxSmKFHFkImbtt5qotqqBjzNhoBEwXdoFstg7PL6MD0-N_q6uazI=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphblKiiPkneX39aj6QRrEFTzC_N9HY5U7JnY16sBBlfQE-uzDmgO0Ri7UJZhbdpwrSOO5Gd_0GEqjlSvKTNRNKXQKSd26d4=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaVGQTdu9GG7h3NGjgeHDPJ4Icba7a8moNmAZxqaYDWU2TMDCkfa5x-Jos-qrZVW-ihmBI7xZAMJFt7wqZMJf9QOx4ZiM4=w540",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbrLCQxRzDAuL1TtfbhtffggFzCsxnCWeKdp5SoKApEKpe39esuRe6p33mJomPcJ2sn0sp8LY6KoFXwOWljL4Q3a5J2D73m=w540"
+      ]
+    },
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
   },
   {
     "slug": "ink-and-indigo",
