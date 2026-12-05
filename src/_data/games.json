@@ -59,7 +59,8 @@
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
-    }
+    },
+    "privacyUrl": "https://sites.google.com/view/dabba-jam/home"
   },
   {
     "slug": "unbuild-3d",
@@ -89,7 +90,8 @@
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
-    }
+    },
+    "privacyUrl": "https://sites.google.com/view/unbuild-3d"
   },
   {
     "slug": "manjha",
