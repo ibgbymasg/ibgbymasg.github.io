@@ -1,7 +1,7 @@
 {
   "name": "IBG Studios",
   "tagline": "Play, crafted with care.",
-  "description": "IBG Studios makes small, beautiful mobile games from everyday India. Calm to play, fair by design.",
+  "description": "IBG Studios makes hand-crafted mobile games, inspired by everyday India. Calm to play, fair by design.",
   "url": "https://ibgstudios.tech",
   "_url_note": "The live address. Must match root/CNAME. Until DNS is set up, the site also works at https://ibgbymasg.github.io.",
   "supportEmail": "ibgstudios26@gmail.com",

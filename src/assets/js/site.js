@@ -1,5 +1,27 @@
-// IBG Studios website: games filter, sign-up form and click-to-load trailers. No framework.
+// IBG Studios website: theme switch, games filter, sign-up form and click-to-load trailers. No framework.
 (() => {
+  // Theme switch: dark <-> light. Saved in this browser; with nothing saved the device setting decides.
+  const toggle = document.querySelector(".theme-toggle");
+  if (toggle) {
+    const root = document.documentElement;
+    const media = window.matchMedia("(prefers-color-scheme: light)");
+    const current = () => root.dataset.theme || (media.matches ? "light" : "dark");
+    const paint = () => {
+      const now = current();
+      toggle.dataset.current = now;
+      toggle.setAttribute("aria-label", now === "light" ? "Switch to dark theme" : "Switch to light theme");
+    };
+    toggle.hidden = false;
+    paint();
+    media.addEventListener("change", paint);
+    toggle.addEventListener("click", () => {
+      const next = current() === "light" ? "dark" : "light";
+      root.dataset.theme = next;
+      try { localStorage.setItem("ibg-theme", next); } catch (e) {}
+      paint();
+    });
+  }
+
   // Games filter (homepage)
   const grid = document.getElementById("game-grid");
   const chips = document.querySelectorAll(".filters .chip");

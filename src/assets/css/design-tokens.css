@@ -38,6 +38,7 @@
   --ibg-text:            var(--ibg-text-chalk);
   --ibg-primary:         var(--ibg-accent-jalebi);
   --ibg-focus:           var(--ibg-accent-indigo);
+  --ibg-primary-text:    var(--ibg-accent-jalebi); /* jalebi used as text */
 
   /* ---- Type families ------------------------------------------------ */
   --ibg-font-display: "Baloo 2", "Baloo Da 2", system-ui, sans-serif;
@@ -90,6 +91,48 @@
   --ibg-dur-slow:     400ms;
   --ibg-splash-full:  2400ms; /* first launch + after updates */
   --ibg-splash-short: 1000ms; /* every other launch */
+}
+
+/* ---- Light theme (v1.1) ---------------------------------------------
+   Same brand, daylight grounds. Accents keep their hue but darken when
+   used as text so every pair passes 4.5:1. Fills (buttons, chips) keep
+   the original accent with dark text. Use data-theme="light" or "dark"
+   on <html> to force a theme; with neither, the device setting decides. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ibg-bg-night:        #FFF7ED; /* page: chalk */
+  --ibg-bg-ink:          #F5EADB; /* bands: warm paper */
+  --ibg-surface-raised:  #FFFFFF; /* cards */
+  --ibg-line:            #E3D6C3; /* hairlines */
+  --ibg-text-chalk:      #1B1838; /* main text 16:1 on page */
+  --ibg-text-muted:      #55507A; /* 7.0:1 on page, 6.3:1 on bands */
+  --ibg-accent-indigo:   #4B3FD9; /* links 6.6:1 */
+  --ibg-accent-monsoon:  #0A7268; /* 5.5:1 */
+  --ibg-accent-turmeric: #8A5800; /* 5.7:1 (as text) */
+  --ibg-accent-kite:     #C2185B; /* 5.5:1 */
+  --ibg-state-success:   #1F7A2E; /* 5.1:1 */
+  --ibg-state-error:     #C62828; /* 5.3:1 */
+  --ibg-primary-text:    #A34E00; /* jalebi as text 5.4:1; fills keep #FF9F1C */
+  --ibg-shadow-raised:   0 6px 20px rgba(60, 40, 20, 0.10);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+  --ibg-bg-night:        #FFF7ED; /* page: chalk */
+    --ibg-bg-ink:          #F5EADB; /* bands: warm paper */
+    --ibg-surface-raised:  #FFFFFF; /* cards */
+    --ibg-line:            #E3D6C3; /* hairlines */
+    --ibg-text-chalk:      #1B1838; /* main text 16:1 on page */
+    --ibg-text-muted:      #55507A; /* 7.0:1 on page, 6.3:1 on bands */
+    --ibg-accent-indigo:   #4B3FD9; /* links 6.6:1 */
+    --ibg-accent-monsoon:  #0A7268; /* 5.5:1 */
+    --ibg-accent-turmeric: #8A5800; /* 5.7:1 (as text) */
+    --ibg-accent-kite:     #C2185B; /* 5.5:1 */
+    --ibg-state-success:   #1F7A2E; /* 5.1:1 */
+    --ibg-state-error:     #C62828; /* 5.3:1 */
+    --ibg-primary-text:    #A34E00; /* jalebi as text 5.4:1; fills keep #FF9F1C */
+    --ibg-shadow-raised:   0 6px 20px rgba(60, 40, 20, 0.10);
+  }
 }
 
 /* ---- Optional helpers --------------------------------------------- */
