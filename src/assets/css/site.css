@@ -208,3 +208,6 @@ ul { margin: 0; padding: 0; }
 .card-link, .featured a[aria-hidden] { text-decoration: none; }
 .signup-status { font: var(--ibg-text-body); color: var(--ibg-state-success); }
 .signup-status.is-error { color: var(--ibg-state-error); }
+.press-games > li { display: flex; flex-direction: column; gap: var(--ibg-space-3); }
+.press-feature { border-radius: var(--ibg-radius-md); }
+.press-files { display: flex; flex-wrap: wrap; gap: var(--ibg-space-2) var(--ibg-space-3); margin: 0; font: var(--ibg-text-caption); }
