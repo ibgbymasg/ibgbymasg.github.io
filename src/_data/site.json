@@ -15,5 +15,15 @@
   "privacyLastUpdated": "5 December 2026",
   "founded": "2026",
   "location": "India",
-  "socialImage": "/assets/img/brand/og-default.png"
+  "socialImage": "/assets/img/brand/og-default.png",
+  "social": [
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@IBGStudiosOfficial"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/IBGStudiosOfficial"
+    }
+  ]
 }

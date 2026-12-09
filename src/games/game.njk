@@ -31,9 +31,9 @@ eleventyComputed:
     </div>
   </section>
 
+  {%- if game.youtubeId %}
   <section class="wrap section" aria-labelledby="trailer-title">
     <h2 id="trailer-title" class="display-m">Trailer</h2>
-    {%- if game.youtubeId %}
     <div class="video" data-youtube="{{ game.youtubeId }}">
       <button type="button" class="video-play" aria-label="Play the {{ game.name }} trailer">
         <img src="https://i.ytimg.com/vi/{{ game.youtubeId }}/hqdefault.jpg" alt="" loading="lazy">
@@ -41,10 +41,8 @@ eleventyComputed:
       </button>
     </div>
     <p class="fine">The video loads from YouTube when you press play.</p>
-    {%- else %}
-    <div class="ph" style="aspect-ratio: 16 / 9" role="img" aria-label="{{ game.name }} trailer coming soon"><span>{{ game.name }}<br><small>Gameplay trailer placeholder (add youtubeId in games.json)</small></span></div>
-    {%- endif %}
   </section>
+  {%- endif %}
 
   <section class="wrap section" aria-labelledby="shots-title">
     <h2 id="shots-title" class="display-m">Screenshots</h2>

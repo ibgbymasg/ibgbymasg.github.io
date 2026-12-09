@@ -144,7 +144,7 @@
     "name": "Manjha",
     "storeTitle": "Manjha: Kite Untangle Puzzle",
     "show": true,
-    "status": "soon",
+    "status": "out",
     "shelf": "Puzzle",
     "tags": [
       "Puzzle",
@@ -160,7 +160,7 @@
       "Plays offline, with no energy, no lives and no account",
       "Ads for a revive are your choice, Remove Ads is a one-time purchase, and kite packs never help you win"
     ],
-    "playUrl": "",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.manjha",
     "packageId": "com.ibgstudios.manjha",
     "youtubeId": "",
     "screenshots": 8,

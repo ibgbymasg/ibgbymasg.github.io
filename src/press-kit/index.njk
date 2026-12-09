@@ -32,6 +32,7 @@ description: Logos, a studio fact sheet and game art for press and creators cove
       <div><dt>Games out now</dt>{% set outNames = [] %}{% for g in games | shown %}{% if g.status == "out" %}{% set outNames = (outNames.push(g.name), outNames) %}{% endif %}{% endfor %}<dd>{{ outNames | join(", ") }}</dd></div>
       <div><dt>Business model</dt><dd>Free to play, optional ads, one-time Remove Ads</dd></div>
       <div><dt>Website</dt><dd><a href="{{ site.url }}">{{ site.url | replace("https://", "") }}</a></dd></div>
+      <div><dt>Follow</dt><dd>{% for s in site.social %}<a href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd></div>
       <div><dt>Press contact</dt><dd><a href="mailto:{{ site.supportEmail }}?subject=Press">{{ site.supportEmail }}</a></dd></div>
     </dl>
     <div class="prose">

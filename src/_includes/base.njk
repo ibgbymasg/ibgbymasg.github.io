@@ -84,6 +84,9 @@
           <li><a href="/press-kit/">Press kit</a></li>
           <li><a href="/privacy/">Privacy</a></li>
           <li><a href="/support/">Support</a></li>
+          {%- for s in site.social %}
+          <li><a href="{{ s.url }}" rel="noopener me">{{ s.name }}</a></li>
+          {%- endfor %}
           {%- if site.playDeveloperUrl %}
           <li><a href="{{ site.playDeveloperUrl }}" rel="noopener">Google Play</a></li>
           {%- endif %}
