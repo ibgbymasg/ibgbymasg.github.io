@@ -1,10 +1,10 @@
 // IBG Studios website: theme switch, games filter, sign-up form and click-to-load trailers. No framework.
 (() => {
-  // Theme switch: dark (default) <-> light. The choice is saved in this browser.
+  // Theme switch: light (default) <-> dark. The choice is saved in this browser.
   const toggle = document.querySelector(".theme-toggle");
   if (toggle) {
     const root = document.documentElement;
-    const current = () => root.dataset.theme || "dark";
+    const current = () => root.dataset.theme || "light";
     const paint = () => {
       const now = current();
       toggle.dataset.current = now;
@@ -84,4 +84,52 @@
       iframe.focus();
     });
   });
+
+  // Hero diorama: tilts gently toward the pointer and with scroll (smoothly damped). Off in calm mode.
+  const stage = document.querySelector(".diorama-stage");
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (stage && !calm.matches) {
+    const base = { x: 6, y: -10 };
+    let tx = base.x, ty = base.y, cx = tx, cy = ty, raf = 0;
+    const tick = () => {
+      cx += (tx - cx) * 0.08;
+      cy += (ty - cy) * 0.08;
+      stage.style.transform = `rotateX(${cx.toFixed(2)}deg) rotateY(${cy.toFixed(2)}deg)`;
+      raf = Math.abs(tx - cx) + Math.abs(ty - cy) > 0.02 ? requestAnimationFrame(tick) : 0;
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    const scrollTilt = () => Math.min(window.scrollY / 40, 8);
+    window.addEventListener("pointermove", (e) => {
+      if (e.pointerType !== "mouse") return;
+      const r = stage.getBoundingClientRect();
+      const nx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (window.innerWidth / 2)));
+      const ny = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (window.innerHeight / 2)));
+      ty = base.y + nx * 10;
+      tx = base.x - ny * 7 + scrollTilt();
+      kick();
+    }, { passive: true });
+    window.addEventListener("scroll", () => { tx = base.x + scrollTilt(); kick(); }, { passive: true });
+  }
+
+  // Quick look: tapping a game's toy art opens a short preview. Ctrl/Cmd-click still opens the page.
+  const dialog = document.querySelector(".quicklook");
+  if (dialog && typeof dialog.showModal === "function") {
+    const content = dialog.querySelector(".ql-content");
+    let opener = null;
+    document.querySelectorAll("[data-quicklook]").forEach((link) => {
+      link.addEventListener("click", (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+        const tpl = document.getElementById("ql-" + link.dataset.quicklook);
+        if (!tpl) return;
+        e.preventDefault();
+        opener = link;
+        content.replaceChildren(tpl.content.cloneNode(true));
+        dialog.showModal();
+        dialog.scrollTop = 0;
+      });
+    });
+    dialog.querySelector(".ql-close").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener("close", () => { if (opener) opener.focus(); });
+  }
 })();
