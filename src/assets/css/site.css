@@ -171,7 +171,12 @@ ul { margin: 0; padding: 0; }
 .video-icon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px; border-radius: 50%; background: var(--ibg-primary); color: var(--ibg-on-accent); display: flex; align-items: center; justify-content: center; }
 .shots { list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(160px, 220px); gap: var(--ibg-space-4); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--ibg-space-3); }
 .shots li { scroll-snap-align: start; }
-.shots img { border-radius: var(--ibg-radius-md); aspect-ratio: 9 / 16; object-fit: cover; width: 100%; height: auto; }
+.shots img { border-radius: var(--ibg-radius-md); width: 100%; height: auto; }
+/* Real screenshots keep their own shape (portrait or landscape) at one height */
+.shots--real { display: flex; grid-auto-flow: unset; }
+.shots--real li { flex: none; }
+.shots--real img { height: 380px; width: auto; max-width: none; }
+@media (max-width: 480px) { .shots--real img { height: 300px; } }
 .game-about { display: grid; gap: var(--ibg-space-6); align-items: start; }
 @media (min-width: 900px) { .game-about { grid-template-columns: 3fr 2fr; } }
 .game-about > div:first-child { display: flex; flex-direction: column; gap: var(--ibg-space-4); }

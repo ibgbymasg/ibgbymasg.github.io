@@ -68,7 +68,7 @@ description: Logos, a studio fact sheet and game art for press and creators cove
         <a class="text-link" href="{{ game.art['key-art'] | replace('=w1200', '=s0') }}" target="_blank" rel="noopener">Feature graphic (1024×500)</a>
         <a class="text-link" href="{{ game.art.icon | replace('=s256', '=s0') }}" target="_blank" rel="noopener">Icon (512×512)</a>
         {%- for shot in game.art.screenshots %}
-        <a class="text-link" href="{{ shot | replace('=w540', '=s0') }}" target="_blank" rel="noopener">Screenshot {{ loop.index }}</a>
+        <a class="text-link" href="{{ shot | replace('=h760', '=s0') }}" target="_blank" rel="noopener">Screenshot {{ loop.index }}</a>
         {%- endfor %}
       </p>
       {%- elif game.pressPack %}
