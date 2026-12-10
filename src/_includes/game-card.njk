@@ -1,12 +1,20 @@
 <li class="game-card toy-card" data-status="{{ game.status }}" style="--game: {{ game.accent }}">
-  <a class="toy-card-art" href="/games/{{ game.slug }}/" data-quicklook="{{ game.slug }}" aria-label="{{ game.name }}: quick look">
+  <a class="toy-card-art{% if game.art and game.art['key-art'] %} toy-card-art--real{% endif %}" href="/games/{{ game.slug }}/" data-quicklook="{{ game.slug }}" aria-label="{{ game.name }}: quick look">
+    {%- if game.art and game.art['key-art'] %}
+    <img class="card-keyart" src="{{ game.art['key-art'] }}" alt="" loading="lazy">
+    {%- else %}
     <img src="/assets/img/toys/{{ game.slug }}.svg" alt="" width="140" height="140" loading="lazy">
+    {%- endif %}
   </a>
   <div class="toy-card-body">
-    <p class="status-tag status-tag--{{ game.status }}">{% if game.status == "out" %}Out now{% else %}Coming soon{% endif %}</p>
-    <h3 class="card-title"><a href="/games/{{ game.slug }}/">{{ game.name }}</a></h3>
+    <div class="card-head">
+      {%- if game.art and game.art.icon %}<img class="card-icon" src="{{ game.art.icon }}" alt="" width="56" height="56" loading="lazy">{% endif %}
+      <div>
+        <h3 class="card-title"><a href="/games/{{ game.slug }}/">{{ game.name }}</a></h3>
+        <ul class="tags" aria-label="Tags">{% for t in game.tags %}<li class="tag">{{ t }}</li>{% endfor %}</ul>
+      </div>
+    </div>
     <p class="muted">{{ game.oneLine }}</p>
-    <ul class="tags" aria-label="Tags">{% for t in game.tags %}<li class="tag">{{ t }}</li>{% endfor %}</ul>
-    {%- if game.status == "out" %}<div class="card-cta">{% include "play-cta.njk" %}</div>{% endif %}
+    {%- if game.playUrl %}<div class="card-cta">{% include "play-cta.njk" %}</div>{% endif %}
   </div>
 </li>
