@@ -1,0 +1,68 @@
+---
+layout: base.njk
+title: Our world
+description: "Take an evening walk down the lane where every IBG Studios game is a shop: a sweet shop, a dabbawala stand, a carpenter's workshop and a rooftop kite stall."
+---
+{%- set heights = ["330px", "380px", "310px", "350px"] -%}
+{%- set windows = ["120px", "170px", "110px", "140px"] -%}
+{%- set lights = ["#FFD23F", "#FF9F1C", "#FF4F8B", "#FFD23F", "#19C6B4", "#FFD23F", "#FF9F1C", "#FF4F8B", "#FFD23F", "#8B7FFF", "#FFD23F"] -%}
+<div class="gali">
+  <section class="wrap gali-top" aria-labelledby="world-title">
+    <span class="gali-moon" aria-hidden="true"></span>
+    <p class="at-eyebrow at-eyebrow--accent">Our world</p>
+    <h1 id="world-title">An evening walk through our games</h1>
+    <p>Every game we make starts from a real place in everyday India. Put them side by side and you get a lane: a sweet shop, a dabbawala stand, a carpenter’s workshop, a rooftop kite stall. Step inside any of them.</p>
+    <ul class="gali-lights" aria-hidden="true">
+      {%- for c in lights %}<li style="--c: {{ c }}; --i: {{ loop.index0 }}"></li>{% endfor %}
+    </ul>
+  </section>
+
+  <section class="wrap" aria-label="Games out now">
+    <ul class="gali-lane">
+      {%- set n = 0 %}
+      {%- for game in games | shown %}{% if game.status == "out" and game.shop %}{% set n = n + 1 %}
+      <li class="shop" style="--awning: {{ game.shop.awning }}; --wall: {{ game.shop.wall }}; --glass: {{ game.shop.glass }}; --h: {{ heights[(n - 1) % 4] }}; --win: {{ windows[(n - 1) % 4] }}">
+        <div class="shop-awning" aria-hidden="true"></div>
+        <div class="shop-body">
+          <div class="shop-sign"><h2>{{ game.name }}</h2><span>{{ game.shop.kind }} · {{ game.tags[0] }}</span></div>
+          <div class="shop-window"><img src="/assets/img/toys/{{ game.slug }}.svg" alt="" width="120" height="120"></div>
+          <p class="shop-line">{{ game.oneLine }}</p>
+          <a class="shop-door" href="/games/{{ game.slug }}/">Step inside<span class="visually-hidden"> {{ game.name }}</span></a>
+        </div>
+      </li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </section>
+  <div class="gali-road" aria-hidden="true"></div>
+</div>
+
+<section class="wrap at-section gali-soon" aria-labelledby="soon-title">
+  <p class="at-eyebrow">Further down the lane</p>
+  <h2 id="soon-title">Opening soon</h2>
+  <ul class="gali-lane">
+    {%- for game in games | shown %}{% if game.status != "out" and game.shop %}
+    <li class="shop shop--shut" style="--awning: {{ game.shop.awning }}; --wall: {{ game.shop.wall }}; --glass: {{ game.shop.glass }}; --h: 300px; --win: 140px">
+      <div class="shop-awning" aria-hidden="true"></div>
+      <div class="shop-body">
+        <div class="shop-sign"><h3 style="margin:0;font:800 26px/28px var(--ibg-font-display)">{{ game.name }}</h3><span>{{ game.shop.kind }}</span></div>
+        <div class="shop-window"><img src="/assets/img/toys/{{ game.slug }}.svg" alt="" width="90" height="90"><b>Opening soon</b></div>
+        <p class="shop-line">{{ game.oneLine }}</p>
+        <a class="shop-door" href="/#signup">Tell me when it opens</a>
+      </div>
+    </li>
+    {%- endif %}{% endfor %}
+  </ul>
+
+  <div class="gali-karkhana">
+    <div>
+      <p class="at-eyebrow at-eyebrow--accent" style="color:#FFE8C7">At the end of the lane</p>
+      <h2>The Karkhana, where every game is made</h2>
+      <p>IBG Studios makes hand-crafted mobile games inspired by everyday India. Each one starts from a real object or craft, is polished like a premium title, and is tuned level by level to be fair.</p>
+    </div>
+    <ul>
+      <li><h3>Made from something real</h3><p>A sweet box, a kite string, a printing block. Never a reskin.</p></li>
+      <li><h3>Smooth on your phone</h3><p>Built and tested on mid-range Android phones.</p></li>
+      <li><h3>Fair</h3><p>You cannot buy a win. Rewarded ads are always your choice, and Remove Ads is a one-time purchase.</p></li>
+    </ul>
+  </div>
+</section>

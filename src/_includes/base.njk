@@ -42,7 +42,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="/assets/css/design-tokens.css">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/toybox.css">
+  <link rel="stylesheet" href="/assets/css/atelier.css">
   {%- if jsonld %}
   <script type="application/ld+json">{{ jsonld | dump | safe }}</script>
   {%- endif %}
@@ -58,8 +58,8 @@
       <nav aria-label="Main">
         <ul class="nav">
           <li><a href="/#games">Games</a></li>
-          <li><a href="/#about">About</a></li>
-          <li><a href="/press-kit/">Press kit</a></li>
+          <li><a href="/our-world/">Our world</a></li>
+          <li><a href="/press-kit/">Press</a></li>
           <li><a href="/support/">Support</a></li>
         </ul>
       </nav>
@@ -74,25 +74,25 @@
     {{ content | safe }}
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-row">
-      <div class="footer-brand">
-        <img src="/assets/img/brand/ibg-emblem-color.svg" alt="" width="32" height="32">
-        <span>© {{ "" | year }} {{ site.name }} · {{ site.tagline }}</span>
+  <footer class="site-footer at-footer">
+    <div class="wrap">
+      <p class="at-wordmark" aria-hidden="true">IBG Studios</p>
+      <div class="footer-row">
+        <span class="footer-brand">© {{ "" | year }} {{ site.name }} · {{ site.tagline }}</span>
+        <nav aria-label="Footer">
+          <ul class="footer-nav">
+            <li><a href="/press-kit/">Press kit</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/support/">Support</a></li>
+            {%- for s in site.social %}
+            <li><a href="{{ s.url }}" rel="noopener me">{{ s.name }}</a></li>
+            {%- endfor %}
+            {%- if site.playDeveloperUrl %}
+            <li><a href="{{ site.playDeveloperUrl }}" rel="noopener">Google Play</a></li>
+            {%- endif %}
+          </ul>
+        </nav>
       </div>
-      <nav aria-label="Footer">
-        <ul class="footer-nav">
-          <li><a href="/press-kit/">Press kit</a></li>
-          <li><a href="/privacy/">Privacy</a></li>
-          <li><a href="/support/">Support</a></li>
-          {%- for s in site.social %}
-          <li><a href="{{ s.url }}" rel="noopener me">{{ s.name }}</a></li>
-          {%- endfor %}
-          {%- if site.playDeveloperUrl %}
-          <li><a href="{{ site.playDeveloperUrl }}" rel="noopener">Google Play</a></li>
-          {%- endif %}
-        </ul>
-      </nav>
     </div>
   </footer>
   <script src="/assets/js/site.js" defer></script>

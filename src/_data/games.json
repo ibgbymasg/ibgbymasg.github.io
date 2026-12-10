@@ -45,7 +45,13 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphYWOYkIBHwB-q6DyT6mhY8hM0dPMTMxJHH5L4d8Kygb4nVAdYzB-NrCztjdJNvP8fiFE8ATozJeTBoHM79Fsj_KkupOUt9P=h760"
       ]
     },
-    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
+    "shop": {
+      "awning": "#E8590C",
+      "wall": "#7C2D12",
+      "glass": "#FFE8C7",
+      "kind": "Sweet shop"
+    }
   },
   {
     "slug": "dabba-jam",
@@ -94,7 +100,28 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphagkesKlZ654N203vuaO_uSz2PtNGe_ec177zqiVJdKyrv_d6VnR3sXhDurh38YHw6u8OyCYv4I0LrhyLZ_PJaQv0F4G1se=h760"
       ]
     },
-    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
+    "focus": true,
+    "facts": [
+      {
+        "n": "1,000",
+        "l": "hand-checked levels"
+      },
+      {
+        "n": "100",
+        "l": "stations, Mumbai to Delhi"
+      },
+      {
+        "n": "Offline",
+        "l": "no account needed"
+      }
+    ],
+    "shop": {
+      "awning": "#F59F00",
+      "wall": "#78350F",
+      "glass": "#FFF1CC",
+      "kind": "Dabbawala stand"
+    }
   },
   {
     "slug": "unbuild-3d",
@@ -139,7 +166,13 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbE83BBcg87STmKLKvZlwwQ1Yd3Y4w_rXUK_lNv7G0OKC69P7flg83d2sYyaqPVEeYIOZRvynr3tXFUGuKZzQhOOd4LI30=h760"
       ]
     },
-    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
+    "shop": {
+      "awning": "#5B4BDB",
+      "wall": "#312E81",
+      "glass": "#E0DDFF",
+      "kind": "Carpenter’s workshop"
+    }
   },
   {
     "slug": "manjha",
@@ -187,7 +220,13 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbrLCQxRzDAuL1TtfbhtffggFzCsxnCWeKdp5SoKApEKpe39esuRe6p33mJomPcJ2sn0sp8LY6KoFXwOWljL4Q3a5J2D73m=h760"
       ]
     },
-    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links."
+    "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
+    "shop": {
+      "awning": "#D6336C",
+      "wall": "#831843",
+      "glass": "#FFE0EC",
+      "kind": "Rooftop kite stall"
+    }
   },
   {
     "slug": "ink-and-indigo",
@@ -217,6 +256,12 @@
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
+    },
+    "shop": {
+      "awning": "#5B4BDB",
+      "wall": "#2E2960",
+      "glass": "#E0DDFF",
+      "kind": "Block printer"
     }
   },
   {
@@ -246,6 +291,12 @@
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
+    },
+    "shop": {
+      "awning": "#12B886",
+      "wall": "#0B5E54",
+      "glass": "#D3F9EE",
+      "kind": "Rain-cloud shop"
     }
   },
   {
@@ -277,6 +328,12 @@
       "admob": true,
       "playBilling": true,
       "crashReports": "[CHECK]"
+    },
+    "shop": {
+      "awning": "#F59F00",
+      "wall": "#5C3D00",
+      "glass": "#FFF1CC",
+      "kind": "Letter shop"
     }
   },
   {
