@@ -203,3 +203,27 @@ html:has(.quicklook[open]) { overflow: hidden; }
 /* Shelf plank for the back row of the diorama */
 .diorama-back::after { content: ""; position: absolute; left: 6%; right: 6%; bottom: 30%; height: 5.5%; border-radius: 10px; background: var(--tb-floor); border: 3px solid var(--tb-ink); box-shadow: 0 6px 0 var(--tb-floor-lip); }
 .diorama-back::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(60% 50% at 50% 0%, rgba(255, 210, 63, 0.18), transparent 70%); }
+
+/* ---- Light background v2: sunlit cream, soft glows, paper band behind games ---- */
+:root[data-theme="light"] { --ibg-bg-night: #FFF8EE; --ibg-bg-ink: #F7EFE2; --tb-band: #F6EBDB; }
+:root[data-theme="light"] body {
+  background:
+    radial-gradient(1100px 620px at 88% -8%, rgba(255, 176, 64, 0.42), transparent 66%),
+    radial-gradient(760px 520px at -8% 18%, rgba(52, 211, 153, 0.20), transparent 70%),
+    radial-gradient(900px 600px at 50% 105%, rgba(255, 159, 28, 0.10), transparent 70%),
+    linear-gradient(#FFF8EE, #FFF4E6);
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+:root[data-theme="light"] .site-header { background: rgba(255, 248, 238, 0.82); }
+/* Full-width warm paper band behind the games */
+#games { position: relative; padding-bottom: 72px; }
+#games::before {
+  content: ""; position: absolute; z-index: -1; top: 48px; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%);
+  background: var(--tb-band, var(--ibg-bg-ink));
+  border-top: 1px solid var(--tb-edge); border-bottom: 1px solid var(--tb-edge);
+}
+:root:not([data-theme="light"]) #games::before { background: var(--ibg-bg-ink); }
+@media (min-width: 720px) { #games { padding-top: 112px; } #games::before { top: 56px; } }
+main { overflow-x: clip; }
+:root[data-theme="light"] .band { background: rgba(255, 255, 255, 0.65); box-shadow: var(--tb-drop); }
