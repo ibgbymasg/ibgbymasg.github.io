@@ -116,11 +116,15 @@ a:hover { color: var(--ob-gold-2); }
 .ob-pill:hover { color: #15120C; filter: brightness(1.06); }
 .ob-pill:active, .ob-btn:active, .ob-card:active { transform: scale(0.98); }
 @media (max-width: 760px) {
-  .ob-nav .brand span { display: none; }
+  .ob-nav .header-row { gap: 12px; }
+  .ob-nav .brand { font-size: 16px; gap: 8px; }
+  .ob-nav .brand span { display: inline; white-space: nowrap; }
+  .ob-nav .brand img { width: 30px; height: 30px; }
   .ob-nav .nav { gap: 16px; }
   .ob-nav .nav li:nth-child(3), .ob-nav .nav li:nth-child(4) { display: none; }
-  .ob-pill { min-height: 38px; padding: 0 14px; font-size: 13px; }
+  .ob-pill { display: none; }
 }
+@media (max-width: 340px) { .ob-nav .nav { gap: 12px; } .ob-nav .nav a { font-size: 13px; } }
 
 /* ---- Buttons ------------------------------------------------------------- */
 .ob-actions { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -270,12 +274,14 @@ a:hover { color: var(--ob-gold-2); }
   border: 1px solid var(--ob-edge); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07); }
 @media (min-width: 900px) { .ob-news { grid-template-columns: 1fr 1fr; gap: 48px; } }
 .ob-news .ob-muted { margin-top: 10px; }
+.ob-news > * { min-width: 0; }
 .ob-form { margin: 0; max-width: none; gap: 10px; }
 .ob-field { flex-wrap: nowrap; gap: 0; padding: 5px; border-radius: 999px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--ob-edge-hi); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .ob-field:focus-within { border-color: color-mix(in srgb, var(--ob-gold) 60%, transparent); }
-.ob-field input { flex: 1; min-width: 0; min-height: 48px; padding: 0 18px; border: 0 !important; background: transparent !important; color: var(--ob-ivory); font: 400 16px/1 var(--ob-ui); }
+.ob-field input { flex: 1 1 0; width: 100%; min-width: 0; min-height: 48px; padding: 0 18px; border: 0 !important; background: transparent !important; color: var(--ob-ivory); font: 400 16px/1 var(--ob-ui); }
 .ob-field input:focus { outline: none !important; }
-.ob-field .ob-btn { min-height: 48px; padding: 0 22px; }
+.ob-field .ob-btn { flex: none; min-height: 48px; padding: 0 22px; }
+@media (max-width: 400px) { .ob-field input { padding: 0 12px; } .ob-field .ob-btn { padding: 0 16px; font-size: 15px; } }
 .ob-form .check, .ob-form .fine { color: var(--ob-slate); font-size: 14px; }
 .ob-form .check input { accent-color: var(--ob-gold); }
 .ob-foot-grid { display: grid; gap: 36px; margin-top: 56px; }
