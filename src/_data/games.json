@@ -13,11 +13,13 @@
     ],
     "accent": "#FF9F1C",
     "oneLine": "Drop and merge sweets to pack each customer's box.",
-    "about": "Drop sweets into the box and merge matching ones into something finer. Every customer wants a different box, and the halwai's counter keeps filling. Short, calm rounds you can play with one thumb.",
+    "about": "Drop sweets into the box and merge matching ones into something finer. Walk the Halwai Journey, one road of 100 levels across 10 festive chapters, where every customer wants a different box and each chapter ends with a boss customer. When the road is done, Endless mode keeps the counter open.",
     "features": [
-      "Drop, merge and pack sweets inspired by the Indian halwai",
-      "Short rounds made for one thumb and a few calm minutes",
-      "Smooth on mid-range Android phones",
+      "100 levels across 10 chapters on the Halwai Journey map, each replayable for 3 stars",
+      "Customer orders, golden sweets, combo chains and a boss customer at the end of every chapter",
+      "Endless mode, daily missions, a play streak and a sweets album to fill",
+      "Google Play Games achievements, an Endless leaderboard and cloud save",
+      "Plays offline, with no account",
       "Rewarded ads are always your choice, and one purchase turns off the ads between levels"
     ],
     "playUrl": "https://play.google.com/store/apps/details?id=com.mithaibox.game",
@@ -101,7 +103,6 @@
       ]
     },
     "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
-    "focus": true,
     "facts": [
       {
         "n": "1,000",
@@ -136,17 +137,19 @@
     ],
     "accent": "#8B7FFF",
     "oneLine": "Slide blocks out of a 3D sculpture to reveal its core.",
-    "about": "Turn the sculpture, find the block that is free, and slide it out. Piece by piece, shipping containers, auto-rickshaws and other vehicles come apart until only the core is left.",
+    "about": "Turn the sculpture, find the block that is free, and slide it out. A voyage of 220 levels follows India's coast, with a boss puzzle at the end of each stretch. Locked blocks, hidden arrows, bombs, chains and ships that tilt as you work keep every stretch fresh.",
     "features": [
-      "Slide blocks out of 3D sculptures in the right order",
-      "Rounds built around auto-rickshaws, shipping containers and more",
-      "Smooth on mid-range Android phones",
-      "Rewarded ads are always your choice, and Remove Ads is a one-time purchase"
+      "220 levels on a voyage along India's coast, with a boss puzzle at the end of each stretch",
+      "Locked blocks, hidden arrows, bomb and chained blocks, and ships that tilt as blocks come out",
+      "Hints, X-ray and star goals, plus colour-blind and reduce-motion options",
+      "Block skins, skies and vehicles to collect in your Garage, with a daily puzzle and quests",
+      "Plays offline, with no account",
+      "No full-screen ads in the first 20 levels; Remove Ads is a one-time purchase"
     ],
     "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.unbuild3d",
     "packageId": "com.ibgstudios.unbuild3d",
     "youtubeId": "",
-    "screenshots": 6,
+    "screenshots": 8,
     "privacy": {
       "admob": true,
       "playBilling": true,
@@ -154,16 +157,18 @@
     },
     "privacyUrl": "https://sites.google.com/view/unbuild-3d",
     "art": {
-      "icon": "https://play-lh.googleusercontent.com/j8f_Slluq62LBPkEs4OGolvun-yaUDnNvUVzsmTbq0d4SrnZ8qfhIjIJtaCttKtfvb6TY8dYB0KiUCZkq77A=s256",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrQ3wguBms5VwwfF64wkAn-QE8FM3-9t6usmuO_jB8tAlAYZdbkIUgMgyI1fFu-kZCO1A2NFq2_ZOmgtz1WTFW9NK2Yzs=s256",
       "key-art": "https://play-lh.googleusercontent.com/Hv86b44OO3fRZXxmZWmAStBU6lM6lFSn9m4b8UIYdL_JrwJF-jNL0w_X5Iy1FQhb0wEjmaD58xJF5icQeuxB3A=w1200",
       "banner": "https://play-lh.googleusercontent.com/Hv86b44OO3fRZXxmZWmAStBU6lM6lFSn9m4b8UIYdL_JrwJF-jNL0w_X5Iy1FQhb0wEjmaD58xJF5icQeuxB3A=w2048",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbyMYocKzmoMwDf9zJz1yeQSc9dnr2uHwtfNh3D_FFEpBXretwijXwu_-s8RgXiI8Tw4QAg_GzZ091dyPcINy24y6A-yQ=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYLPcQXX4q4etULZQleBpNYFRN141TKWhl7gtjSkKEkcGARIPD-UBa8_BibJrfsFStQr9FGETSZvvV51rQ9DCrjUdNgrQ=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha1awGBktcdUVi-TJ-G0UmJ9U183Snz27OhGVZcdzKyjpuTRVPNZvVGjxnkGYyng6GHRHH8Tmgoy8GFreJrpNpN03Wr1wf4=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZpevcX4fKnRoLE14-BkzipQtRf9ZjVmyLSYKH3AYmk7TiuDOSBrv7t33dl734Ihc6J6nvJfO7LO2_fp7CG9d8kx_YN_m4=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYb0jU5oDoXM9vGw4KpWiFFjPLSSzgz0grkadPeLwFXX0TZZqU0I2A77eNEscSvUfD4me8lxVo1o19TzQcmxgVC09iiAw8=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbE83BBcg87STmKLKvZlwwQ1Yd3Y4w_rXUK_lNv7G0OKC69P7flg83d2sYyaqPVEeYIOZRvynr3tXFUGuKZzQhOOd4LI30=h760"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbJJf9U3s3F79MKICXOCNAg5HaSIY5_eE1DQv5ZEN4fR98z0bh8kGxZAARCPnBMZAugu4x0lNOuDIdF7CD01pXNY_75EZ0=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZsjO_N5RQKRKfOi9fPEvKpNHYiPWvDQ2UcsHEUAFII0ogPJudeJ8RB3dKrtV4ZuPmb8oy4K8oLxvGqPQ2vOQIW3MZWH4Q=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbNFA50mt6jR3x-WlyRjnIiSEn4GadDWW7CYHy_roywP1W_Q1ahAat3pE-9OQJH9gZ9RAvdxQyDR1sAD7S7uNuW8yx-7jfQ=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY0H-J_jGnN4hABzy1IqAgewyRKT8D2VbXHxez4S3T-Wo3QaKkm8ngDUCIi3xIdxj5DJGPFyulQ7ntAJBdULy0hil7wZ6Ps=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ6GwcUlM6rvWN6K3XuR-jqniLklEtjf7EY5vuDO8NBAjnH9g_SWp8uMFZxTjlxYsJeZgPZNV7LnxmAoywi2Z7mDxOv5u9e=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha-qUkiJEjTnZPtJAo9e9FUsTdjag5VseEj1f0xh1AsJHAJlnXhWgP0MiDsMQyRiDN1ahJugthHqu4tbV5XL3Y5_ZdRCwTA=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaQ4AICrTLLL5eQ147ImO3d6K-PrhWBIa-g5t6Lck6nE5vPmEsLuWNtUm8DjgeFVzioPiMS0QfusGPFBxd3Wpxi9a7XuA=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaN1OcjblKOwd_aB54dCnhgFdTcm0XlsWHiZ6VjNLPnwSdWjO2ya4yXAXohQsTDeoQ7AZVpG_SX5KcMFFnRCwKQ_JGEvw=h760"
       ]
     },
     "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
@@ -206,18 +211,18 @@
     },
     "privacyUrl": "https://sites.google.com/view/manjha-kite-untangle-puzzle",
     "art": {
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphasTHAheo_67QdXKW79KgneJwR700B8Bhb-xwkb9qNWrRNtHoG7kKGL5BVlPLApifD7-ytjBF3M18ytQxTS4XwzhhQovy1s=s256",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbwjuEjyAwjPw5FqktZC418r78rKFbsRh2N6OoC6YX4AStACng9undV_fS97dd2VooVf3RZgnUksY5gBeLYWUlnEV86AJk=s256",
       "key-art": "https://play-lh.googleusercontent.com/pcsb/AEecphYWmP5sWLj0pkpmoHca5b5877OmvsrpxYwC4jR-G_VU8-8gRfgCqgt1IUmdpeKCJVHy2LrFiyrVt6DYukVz2_4dfLM20Q=w1200",
       "banner": "https://play-lh.googleusercontent.com/pcsb/AEecphYWmP5sWLj0pkpmoHca5b5877OmvsrpxYwC4jR-G_VU8-8gRfgCqgt1IUmdpeKCJVHy2LrFiyrVt6DYukVz2_4dfLM20Q=w2048",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYgIQe1TieCpb9BaanN7LBcxQ8Afvf1Z4F01iLnrggGzdrEMJ-CKfKxWOXlu1-RsBFUJxLC5lziyAZTabFNXpNP9nmlODA=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbANsDAYyuZf2xculSr0omsk_5BAjEW6VW8UYUU9Pz4tNWkb-xpm7ImFhPfFqXZhAAtGAfkMhUEMQso3tRX3K3vEAGW3IDg=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha7whJ2ObNPvY-qJ8aKvy4I8vlUXPZPWuD0eBCuYrEfX5C9FqKfy4SXIO8aP7EaMSYKGmK29JxXWBGZp-CSEVsI9NxbPSg5=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ7mhPy-LGRYx_sk4AcbIC2opCvhTC6lS4f_jaKrWDrygBrCOQtVfgDbxFshBKIS21ZbmooGZFO9KaCtJHMzTr0mMQsIw=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY9tKZg7OyWXlS_pyJr2RPaGvVciq9xymw6N5t8uLbKxSmKFHFkImbtt5qotqqBjzNhoBEwXdoFstg7PL6MD0-N_q6uazI=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphblKiiPkneX39aj6QRrEFTzC_N9HY5U7JnY16sBBlfQE-uzDmgO0Ri7UJZhbdpwrSOO5Gd_0GEqjlSvKTNRNKXQKSd26d4=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaVGQTdu9GG7h3NGjgeHDPJ4Icba7a8moNmAZxqaYDWU2TMDCkfa5x-Jos-qrZVW-ihmBI7xZAMJFt7wqZMJf9QOx4ZiM4=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbrLCQxRzDAuL1TtfbhtffggFzCsxnCWeKdp5SoKApEKpe39esuRe6p33mJomPcJ2sn0sp8LY6KoFXwOWljL4Q3a5J2D73m=h760"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphajxo5ZwYEWa-odK0IrQuwcipLU1rmpujMP8rCaot1aqYDRy_HeAoWQDtopnWla7oS8XD84uv5AUvEVSYoAK5U9GnQKP00=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYSLA01IzXfrXt-Ueg_8NXlSFL1WZCWSO-Wx8Y10hfu-DJH7uLygoKjN4VNDg2D9xTKH8gWg_Frq-m-OH2CqlulRYBKDPs=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY3oYECQ4L7EOzzcnEO6ywUm2z8flNcaUvGApRvMyP21bDvnecHgRBFNHhdOJ4GQI9Lbk3iJAzYwUCsoX5ewSqvVqqZjF0=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY0MIsfjnZFOriSWvJi4yfqbDCVol2h8BE039bBlsnc06CeK0aqzReBt5ImSD4qlvNXRfuqY6VcsI-NU2S7cc8cFi7jVEc=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha3WVwaRdl2jSWjlMnVqjMeApb_FQiAPJYuNAM-_PERKhKzJ286RJ8XgbN168O0Ug9kQUpQ1GWA4W2hF-vJyYHJHIVRV2I=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYQ9NHmIH2QDsYUN7JaeaksBNF0NU3VnVqKmbTTZaqW_gV0vDNBYFMwXkSuZDI0O4_1HGQ_Rfqs0_g10YszD2CJ1qgTfRA=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb7S_HcG7mLTu8oEIhuUUNlpp18AKurCB2S2QpX3f6koQqX3HkWN41GAoaoGvFYGQfPRfCwxOR2Qd6Hmjrhg1omvZ8rAqDc=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZsVEI3XjNkF5fNOU6S9R-P4660_zJSRLNldPUqiNLB5P1l2mXe4tDYQNyTwbdyIjprtSldZFvh6fGyuhn5FUumhUU9eZs=h760"
       ]
     },
     "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
@@ -226,7 +231,22 @@
       "wall": "#831843",
       "glass": "#FFE0EC",
       "kind": "Rooftop kite stall"
-    }
+    },
+    "focus": true,
+    "facts": [
+      {
+        "n": "300",
+        "l": "untangle puzzles"
+      },
+      {
+        "n": "12",
+        "l": "kite cities, Purani Dilli to Udaipur"
+      },
+      {
+        "n": "Daily",
+        "l": "Knot, a fresh puzzle every day"
+      }
+    ]
   },
   {
     "slug": "ink-and-indigo",
