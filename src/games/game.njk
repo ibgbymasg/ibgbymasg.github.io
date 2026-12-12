@@ -82,7 +82,7 @@ eleventyComputed:
         <p class="muted">{% if game.status == "out" %}Play at your own pace. Rewarded ads are always your choice, and one purchase removes the ads between levels.{% else %}Join the mailing list and we'll send one short email on launch day.{% endif %}</p>
       </div>
       <div class="actions">
-        {%- if game.status == "out" %}{% include "play-cta.njk" %}{% else %}<a class="btn btn--primary" href="/#signup">Get new-game news</a>{% endif %}
+        {%- if game.status == "out" %}{% include "play-cta.njk" %}{% else %}<a class="btn btn--primary" href="#news">Get new-game news</a>{% endif %}
       </div>
     </div>
     <p class="fine game-links"><a href="{{ game.privacyUrl or ('/privacy/' + game.slug + '/') }}">{{ game.name }} privacy policy</a> · <a href="/support/">Support</a> · <a href="/press-kit/#{{ game.slug }}">Press assets</a></p>

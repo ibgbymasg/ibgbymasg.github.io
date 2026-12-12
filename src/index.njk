@@ -15,136 +15,125 @@ jsonld:
 
 {%- set shownList = games | shown -%}
 {%- set outCount = (shownList | selectattr("playUrl") | length) -%}
+{%- set focus = shownList | selectattr("focus") | first -%}
 
-<section class="wrap at-hero" aria-labelledby="hero-title">
-  <h1 id="hero-title" class="at-hero-title">{{ site.tagline }}</h1>
-  <div class="at-hero-side">
-    <p class="at-lead">Hand-crafted mobile games, inspired by everyday India. Calm to play, fair by design.</p>
-    <p class="at-live"><span class="dot" aria-hidden="true"></span>{{ outCount }} games out now on Google Play</p>
-  </div>
-</section>
-
-<section class="wrap at-reel" aria-label="Games out now">
-  {%- set n = 0 %}
-  {%- for game in shownList %}{% if game.playUrl and game.art and game.art["key-art"] %}{% set n = n + 1 %}
-  <a class="at-panel{% if n == 1 %} at-panel--lead{% endif %}" href="/games/{{ game.slug }}/" style="--game: {{ game.accent }}">
-    <img src="{{ game.art['key-art'] }}" alt="" loading="{% if n == 1 %}eager{% else %}lazy{% endif %}">
-    <span class="at-panel-text">
-      {%- if n == 1 %}<span class="at-eyebrow at-eyebrow--light">Featured · Out now</span>{% endif %}
-      <span class="at-panel-name">{{ game.name }}</span>
-      <span class="at-panel-line">{% if n == 1 %}{{ game.oneLine }}{% else %}{{ game.tags | join(" · ") }}{% endif %}</span>
-    </span>
-  </a>
-  {%- endif %}{% endfor %}
-</section>
-
-<section id="games" class="wrap at-section" aria-labelledby="games-title">
-  <div class="at-head">
-    <div>
-      <p class="at-eyebrow">Games</p>
-      <h2 id="games-title" class="at-h2">The collection</h2>
+{#- ---------- Hero ---------- #}
+<section class="ob-hero" aria-labelledby="hero-title">
+  <div class="wrap ob-hero-grid">
+    <div class="ob-hero-copy">
+      <p class="ob-eyebrow" data-reveal>IBG Studios · Mobile games from India</p>
+      <h1 id="hero-title" class="ob-hero-title" data-reveal>{{ site.tagline }}</h1>
+      <p class="ob-hero-sub" data-reveal>Hand-crafted mobile games, inspired by everyday India. Calm to play, fair by design.</p>
+      <div class="ob-actions" data-reveal>
+        <a class="ob-btn ob-btn--gold ob-sheen" href="#games">Explore our games</a>
+        <a class="ob-btn ob-btn--glass" href="#news">Get new-game news</a>
+      </div>
+      <p class="ob-live" data-reveal><span class="dot" aria-hidden="true"></span>{{ outCount }} games out now on Google Play</p>
     </div>
-    <p class="at-count">{{ shownList | length }} games · {{ outCount }} out now</p>
+    <ul class="ob-float" aria-label="Games out now">
+      {%- set k = 0 %}
+      {%- for game in shownList %}{% if game.playUrl and game.art and game.art.icon %}{% set k = k + 1 %}
+      <li class="ob-float-{{ k }}" style="--game: {{ game.accent }}; --i: {{ k }}">
+        <a href="/games/{{ game.slug }}/"><img src="{{ game.art.icon }}" alt="{{ game.name }}" width="160" height="160"></a>
+      </li>
+      {%- endif %}{% endfor %}
+    </ul>
   </div>
-  <ol class="at-index">
-    {%- for game in shownList %}
-    <li>
-      <a class="at-row{% if game.status != 'out' %} at-row--soon{% endif %}" href="/games/{{ game.slug }}/">
-        <span class="at-num">{{ "0" if loop.index < 10 }}{{ loop.index }}</span>
-        <span class="at-name">{{ game.name }}</span>
-        <span class="at-line">{{ game.oneLine }}</span>
-        <span class="at-status">{% if game.status == "out" %}Out now{% else %}In development{% endif %}</span>
-        <span class="at-arrow" aria-hidden="true">→</span>
-        {%- if game.art and game.art["key-art"] %}
-        <img class="at-peek" src="{{ game.art['key-art'] }}" alt="" loading="lazy">
-        {%- else %}
-        <span class="at-peek at-peek--toy" style="--game: {{ game.accent }}"><img src="/assets/img/toys/{{ game.slug }}.svg" alt="" loading="lazy"></span>
+</section>
+
+{#- ---------- Games bento ---------- #}
+<section id="games" class="wrap ob-section" aria-labelledby="games-title">
+  <div class="ob-head" data-reveal>
+    <p class="ob-eyebrow">Out now on Google Play</p>
+    <h2 id="games-title" class="ob-h2">Our games</h2>
+  </div>
+  <div class="ob-bento">
+    {%- set ordered = [] %}
+    {%- if focus and focus.playUrl %}{% set _x = ordered.push(focus) %}{% endif %}
+    {%- for game in shownList %}{% if game.playUrl and game.slug != (focus.slug if focus else "") %}{% set _x = ordered.push(game) %}{% endif %}{% endfor %}
+    {%- for game in ordered %}
+    <article class="ob-card{% if loop.first or loop.last %} ob-card--wide{% endif %}" style="--game: {{ game.accent }}" data-reveal data-tilt>
+      <span class="ob-spot" aria-hidden="true"></span>
+      {%- if game.art and game.art["key-art"] %}
+      <div class="ob-card-art"><img src="{{ game.art['key-art'] }}" alt="" loading="lazy"></div>
+      {%- endif %}
+      <div class="ob-card-body">
+        <div class="ob-card-top">
+          {%- if game.art and game.art.icon %}<img class="ob-card-icon" src="{{ game.art.icon }}" alt="" width="56" height="56" loading="lazy">{% endif %}
+          <div>
+            {%- if game.focus %}<p class="ob-eyebrow ob-eyebrow--gold">In focus</p>{% endif %}
+            <h3 class="ob-card-name"><a href="/games/{{ game.slug }}/">{{ game.name }}</a></h3>
+          </div>
+        </div>
+        <ul class="ob-pills">{% for t in game.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+        <p class="ob-card-line">{{ game.oneLine }}</p>
+        {%- if game.focus and game.facts %}
+        <dl class="ob-facts">
+          {%- for f in game.facts %}<div><dt>{{ f.l }}</dt><dd>{{ f.n }}</dd></div>{% endfor %}
+        </dl>
         {%- endif %}
+        <p class="ob-card-links">
+          <a class="ob-arrow" href="{{ game.playUrl }}" rel="noopener">Play on Google Play <span aria-hidden="true">→</span></a>
+          <a class="ob-arrow ob-arrow--quiet" href="/games/{{ game.slug }}/">View game <span aria-hidden="true">→</span></a>
+        </p>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+{#- ---------- In the workshop ---------- #}
+<section class="wrap ob-section" aria-labelledby="workshop-title">
+  <div class="ob-head" data-reveal>
+    <p class="ob-eyebrow">In the workshop</p>
+    <h2 id="workshop-title" class="ob-h2">On the bench now</h2>
+  </div>
+  <ul class="ob-workshop">
+    {%- for game in shownList %}{% if not game.playUrl %}
+    <li style="--game: {{ game.accent }}" data-reveal>
+      <a href="/games/{{ game.slug }}/">
+        <span class="ob-badge">In development</span>
+        <span class="ob-ws-toy"><img src="/assets/img/toys/{{ game.slug }}.svg" alt="" loading="lazy"></span>
+        <span class="ob-ws-name">{{ game.name }}</span>
+        <span class="ob-ws-line">{{ game.oneLine }}</span>
       </a>
     </li>
-    {%- endfor %}
-  </ol>
+    {%- endif %}{% endfor %}
+  </ul>
 </section>
 
-{%- set focus = shownList | selectattr("focus") | first %}
-{%- if focus %}
-<section class="at-focus" aria-labelledby="focus-title" style="--game: {{ focus.accent }}">
-  <div class="wrap at-focus-grid">
-    <div class="at-focus-copy">
-      <p class="at-eyebrow at-eyebrow--accent">In focus</p>
-      <h2 id="focus-title" class="at-h2 at-h2--big">{{ focus.name }}</h2>
-      <p class="at-focus-about">{{ focus.about }}</p>
-      {%- if focus.facts %}
-      <dl class="at-facts">
-        {%- for f in focus.facts %}<div><dt>{{ f.l }}</dt><dd>{{ f.n }}</dd></div>{% endfor %}
-      </dl>
-      {%- endif %}
-      <div class="actions">
-        {% set game = focus %}{% include "play-cta.njk" %}
-        <a class="at-link at-link--light" href="/games/{{ focus.slug }}/">Game page and trailer <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-    {%- if focus.art and focus.art.screenshots %}
-    <div class="at-phones" aria-label="{{ focus.name }} screenshots">
-      {%- for i in [0, 1, 2] %}{% if focus.art.screenshots[i] %}
-      <img class="at-phone at-phone--{{ i }}" src="{{ focus.art.screenshots[i] }}" alt="{{ focus.name }} screenshot {{ i + 1 }}" loading="lazy">
-      {%- endif %}{% endfor %}
-    </div>
-    {%- endif %}
+{#- ---------- How we make games ---------- #}
+<section id="about" class="wrap ob-section" aria-labelledby="about-title">
+  <div class="ob-head" data-reveal>
+    <p class="ob-eyebrow">How we make games</p>
+    <h2 id="about-title" class="ob-h2">Every game, crafted with care.</h2>
   </div>
-</section>
-{%- endif %}
-
-<section id="about" class="wrap at-section" aria-labelledby="about-title">
-  <p class="at-eyebrow">How we make games</p>
-  <h2 id="about-title" class="at-h2">Every game, crafted with care.</h2>
-  <ol class="at-promises">
-    <li><span class="at-bignum" aria-hidden="true">01</span><h3>Made from something real</h3><p>Each game starts from a real object or craft: a sweet box, a tiffin rack, a kite string, a printing block. Never a reskin.</p></li>
-    <li><span class="at-bignum" aria-hidden="true">02</span><h3>Smooth on your phone</h3><p>Built and tested on mid-range Android phones, and polished like a premium title.</p></li>
-    <li><span class="at-bignum" aria-hidden="true">03</span><h3>Fair</h3><p>You cannot buy a win. Rewarded ads are always your choice, and Remove Ads is a one-time purchase.</p></li>
-  </ol>
-  <p class="at-world-link"><a class="at-link" href="/our-world/">Take a walk through our world <span aria-hidden="true">→</span></a></p>
-</section>
-
-<section class="wrap at-section at-doors">
-  <div class="at-door">
-    <p class="at-eyebrow">For press and creators</p>
-    <h3>Press kit</h3>
-    <p>Logos, full-size key art, icons and a fact sheet for every game. Creators may make and monetise videos of our games: just name the game and link our site.</p>
-    <a class="at-link" href="/press-kit/">Open the press kit <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="at-door">
-    <p class="at-eyebrow">Follow the studio</p>
-    <h3>Trailers and notes</h3>
-    <p>New trailers, launches and behind-the-scenes from the workshop.</p>
-    <p class="at-door-links">{% for s in site.social %}<a class="at-link" href="{{ s.url }}" rel="noopener me">{{ s.name }} <span aria-hidden="true">→</span></a>{% endfor %}</p>
-  </div>
-</section>
-
-<section id="signup" class="wrap at-section" aria-labelledby="signup-title">
-  <div class="at-signup">
-    <div>
-      <h2 id="signup-title" class="at-h2">Hear when a new game is out.</h2>
-      <p class="at-sub">One short email when a game launches. You can leave any time. Need help with a game? <a href="/support/">Support</a> or <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a>.</p>
+  <div class="ob-pillars">
+    <div class="ob-pillar" data-reveal>
+      <svg class="ob-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 13h20v13a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM4 9h24v4H4zM16 9v19M16 9c-2-4-7-5-7-2s5 2 7 2c2 0 7 1 7-2s-5-2-7 2"/></svg>
+      <h3>Made from something real</h3>
+      <p>Each game starts from a real object or craft: a sweet box, a tiffin rack, a kite string, a printing block. Never a reskin.</p>
     </div>
-    {%- if site.brevo.formAction %}
-    <form class="signup-form" method="post" action="{{ site.brevo.formAction }}">
-    {%- else %}
-    <form class="signup-form">
-    {%- endif %}
-      <label for="signup-email">Email</label>
-      <div class="field-row">
-        <input id="signup-email" name="EMAIL" type="email" autocomplete="email" required placeholder="you@example.com">
-        <button class="at-btn" type="submit">Sign up</button>
-      </div>
-      <label class="check">
-        <input type="checkbox" name="{{ site.brevo.betaAttribute }}" value="1">
-        <span>I'd like to beta test new games before release</span>
-      </label>
-      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="locale" value="en">
-      <p class="fine">By signing up you agree to our <a href="/privacy/">privacy policy</a>. We use Brevo to send these emails.</p>
-      <p class="signup-status" role="status" aria-live="polite" hidden></p>
-    </form>
+    <div class="ob-pillar" data-reveal>
+      <svg class="ob-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 25h4M12 12l3 3 5-6"/></svg>
+      <h3>Smooth on your phone</h3>
+      <p>Built and tested on mid-range Android phones, and polished like a premium title.</p>
+    </div>
+    <div class="ob-pillar" data-reveal>
+      <svg class="ob-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v24M8 28h16M6 9h20M6 9l-3 8a3 3 0 0 0 6 0zM26 9l-3 8a3 3 0 0 0 6 0z"/></svg>
+      <h3>Fair</h3>
+      <p>You cannot buy a win. Rewarded ads are always your choice, and Remove Ads is a one-time purchase.</p>
+    </div>
+    <a class="ob-pillar ob-pillar--link" href="/our-world/" data-reveal>
+      <span class="ob-eyebrow">Our world</span>
+      <span class="ob-pillar-big">Take a walk down our lane of games</span>
+      <span class="ob-arrow">Open <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="ob-pillar ob-pillar--link" href="/press-kit/" data-reveal>
+      <span class="ob-eyebrow">Press and creators</span>
+      <span class="ob-pillar-big">Logos, key art and fact sheets</span>
+      <span class="ob-pillar-note">Creators may make and monetise videos of our games: just name the game and link our site.</span>
+      <span class="ob-arrow">Press kit <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </section>

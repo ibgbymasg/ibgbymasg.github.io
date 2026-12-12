@@ -1,43 +1,41 @@
-// IBG Studios website: theme switch, games filter, sign-up form and click-to-load trailers. No framework.
+// IBG Studios website: scroll reveals, card tilt, sign-up form and click-to-load trailers. No framework.
 (() => {
-  // Theme switch: light (default) <-> dark. The choice is saved in this browser.
-  const toggle = document.querySelector(".theme-toggle");
-  if (toggle) {
-    const root = document.documentElement;
-    const current = () => root.dataset.theme || "light";
-    const paint = () => {
-      const now = current();
-      toggle.dataset.current = now;
-      toggle.setAttribute("aria-label", now === "light" ? "Switch to dark theme" : "Switch to light theme");
-    };
-    toggle.hidden = false;
-    paint();
-    toggle.addEventListener("click", () => {
-      const next = current() === "light" ? "dark" : "light";
-      root.dataset.theme = next;
-      document.querySelector('meta[name="theme-color"]').setAttribute("content", next === "light" ? "#FFF7ED" : "#0F0E1F");
-      try { localStorage.setItem("ibg-theme", next); } catch (e) {}
-      paint();
-    });
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Staggered reveal as sections scroll in
+  const items = document.querySelectorAll("[data-reveal]");
+  if (!reduce && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      let n = 0;
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.style.setProperty("--d", `${Math.min(n++, 5) * 90}ms`);
+        e.target.classList.add("is-in");
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add("is-in"));
   }
 
-  // Games filter (homepage)
-  const grid = document.getElementById("game-grid");
-  const chips = document.querySelectorAll(".filters .chip");
-  const empty = document.getElementById("games-empty");
-  chips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const f = chip.dataset.filter;
-      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
-      let visible = 0;
-      grid.querySelectorAll(".game-card").forEach((card) => {
-        const show = f === "all" || card.dataset.status === f;
-        card.hidden = !show;
-        if (show) visible++;
+  // Game cards: soft 3D tilt and a light that follows the cursor (mouse only)
+  if (!reduce && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.querySelectorAll("[data-tilt]").forEach((card) => {
+      let raf = 0;
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(() => {
+          card.style.setProperty("--mx", `${x * 100}%`);
+          card.style.setProperty("--my", `${y * 100}%`);
+          card.style.transform = `perspective(1100px) rotateX(${(0.5 - y) * 5}deg) rotateY(${(x - 0.5) * 6}deg) translateY(-4px)`;
+        });
       });
-      if (empty) empty.hidden = visible > 0;
+      card.addEventListener("pointerleave", () => { cancelAnimationFrame(raf); card.style.transform = ""; });
     });
-  });
+  }
 
   // Sign-up form: send to Brevo in the background and show the answer here.
   // If the background send fails (old browser, blocked request), the form posts normally.
