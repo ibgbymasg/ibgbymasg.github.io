@@ -29,9 +29,8 @@
     "privacy": {
       "admob": true,
       "playBilling": true,
-      "crashReports": "Uses Google Analytics for Firebase and Google Play Games. See the full policy."
+      "crashReports": "Uses Google Play Games saved games. See the full policy."
     },
-    "privacyUrl": "/mithai-box/privacy.html",
     "art": {
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaAEtrzzonzmnMBhXbgWa_uFf_2Db8dFHCt58K-jnXzkVSSPct2a-d2D8-wtiQWBkAVvJZDYRRcQlfOOAP-XYwv1cx1_Xk=s256",
       "key-art": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJiUw3RGCbBvCmg9oHZeZ12m9HoCav1gSHJWH3dY8hb7B4i6GkjXV7HmKF0sgkFEbZ-GgVMYScSBqFf_lcaZ-qstob9Y=w1200",
@@ -53,7 +52,10 @@
       "wall": "#7C2D12",
       "glass": "#FFE8C7",
       "kind": "Sweet shop"
-    }
+    },
+    "privacyPage": true,
+    "privacyUrlLegacy": "/mithai-box/privacy.html",
+    "privacyUrlGoogleSites": "https://sites.google.com/view/mithaibox/home"
   },
   {
     "slug": "dabba-jam",

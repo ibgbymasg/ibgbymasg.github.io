@@ -1,0 +1,28 @@
+<p class="fine">Effective {{ site.privacyLastUpdated }} · replaces the version of 29 November 2026</p>
+<p>This policy explains what <strong>Mithai Box: Sweet Merge Puzzle</strong> (the Android app <code>com.mithaibox.game</code>) does with information, and the choices you have. The game is made by IBG Studios, {{ site.location }}.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>The game collects nothing that identifies you. No account, and it never asks for your name, email, phone number, contacts, photos, files or location.</li>
+  <li>Your progress is saved on your phone, with an optional copy in your Google Play Games saved games.</li>
+  <li>The game shows ads through Google AdMob, which uses your advertising ID.</li>
+  <li>Remove Ads is a one-time purchase handled by Google Play. We never see payment details.</li>
+  <li>We do not sell your personal information.</li>
+</ul>
+
+<h2>Information kept on your phone</h2>
+<p>Your levels, stars, coins, shop repairs and settings are saved on your phone. Uninstalling the game or clearing its data deletes them.</p>
+
+<h2>Google Play Games saved games</h2>
+<p>If you are signed in to Google Play Games, a copy of your progress is also kept in your Play Games saved games. This lets you restore your progress on a new phone and carries over progress from the earlier version of the game. Google keeps this copy under your Play Games profile, and we never receive it on our own servers. You can delete it in the Google Play Games app. How Google handles it is explained in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+{% set adsLine = "The game shows optional rewarded videos, which you choose to watch for a reward, and from Level 11 a short ad between some levels." %}{% set consentPath = "Ad privacy options" %}{% set appSetId = false %}
+{% include "policies/_ads.njk" %}
+
+<h2>Purchases (Google Play)</h2>
+<p>Remove Ads is a one-time in-app purchase processed by Google Play under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>. We only learn whether the purchase was made, so the game can turn off the ads and restore the purchase after a reinstall. We never see your card or payment details.</p>
+
+<h2>Sharing from the game</h2>
+<p>If you tap Share, your phone's own share sheet opens, and you choose what to send and to whom. Nothing is sent without you.</p>
+
+{% include "policies/_common-end.njk" %}
