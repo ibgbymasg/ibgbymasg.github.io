@@ -86,7 +86,6 @@
       "playBilling": true,
       "crashReports": "[CHECK]"
     },
-    "privacyUrl": "https://sites.google.com/view/dabba-jam/home",
     "art": {
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbu9W7rmoc6X5oUNv2CNm_fW-CPTLxgZ76KddeGTY72kn-sGowK73mIcdVN8yJhQREmGRyvmjfbOv6pBTwcn-j7cI8VBq4=s256",
       "key-art": "https://play-lh.googleusercontent.com/Swu_M9lyzJs2OMEmOTSPpCmYSS5cu6emZ51DISndUxUxHtHPMrUOfgJeU6ywkCjH-AVw9FbnJ7bz5vq7YnqChJQ=w1200",
@@ -122,7 +121,9 @@
       "wall": "#78350F",
       "glass": "#FFF1CC",
       "kind": "Dabbawala stand"
-    }
+    },
+    "privacyPage": true,
+    "privacyUrlGoogleSites": "https://sites.google.com/view/dabba-jam/home"
   },
   {
     "slug": "unbuild-3d",
@@ -155,7 +156,6 @@
       "playBilling": true,
       "crashReports": "[CHECK]"
     },
-    "privacyUrl": "https://sites.google.com/view/unbuild-3d",
     "art": {
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrQ3wguBms5VwwfF64wkAn-QE8FM3-9t6usmuO_jB8tAlAYZdbkIUgMgyI1fFu-kZCO1A2NFq2_ZOmgtz1WTFW9NK2Yzs=s256",
       "key-art": "https://play-lh.googleusercontent.com/Hv86b44OO3fRZXxmZWmAStBU6lM6lFSn9m4b8UIYdL_JrwJF-jNL0w_X5Iy1FQhb0wEjmaD58xJF5icQeuxB3A=w1200",
@@ -177,7 +177,9 @@
       "wall": "#312E81",
       "glass": "#E0DDFF",
       "kind": "Carpenter’s workshop"
-    }
+    },
+    "privacyPage": true,
+    "privacyUrlGoogleSites": "https://sites.google.com/view/unbuild-3d"
   },
   {
     "slug": "manjha",
@@ -209,7 +211,6 @@
       "playBilling": true,
       "crashReports": "[CHECK]"
     },
-    "privacyUrl": "https://sites.google.com/view/manjha-kite-untangle-puzzle",
     "art": {
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbwjuEjyAwjPw5FqktZC418r78rKFbsRh2N6OoC6YX4AStACng9undV_fS97dd2VooVf3RZgnUksY5gBeLYWUlnEV86AJk=s256",
       "key-art": "https://play-lh.googleusercontent.com/pcsb/AEecphYWmP5sWLj0pkpmoHca5b5877OmvsrpxYwC4jR-G_VU8-8gRfgCqgt1IUmdpeKCJVHy2LrFiyrVt6DYukVz2_4dfLM20Q=w1200",
@@ -246,7 +247,9 @@
         "n": "Daily",
         "l": "Knot, a fresh puzzle every day"
       }
-    ]
+    ],
+    "privacyPage": true,
+    "privacyUrlGoogleSites": "https://sites.google.com/view/manjha-kite-untangle-puzzle"
   },
   {
     "slug": "ink-and-indigo",

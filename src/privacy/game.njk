@@ -7,11 +7,17 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/privacy/{{ game.slug }}/"
 eleventyComputed:
-  noindex: "{{ '' if (game.show and not game.privacyUrl and game.status == 'out') else 'yes' }}"
+  noindex: "{{ '' if (game.show and game.privacyPage) else 'yes' }}"
   title: "{{ game.name }} privacy policy"
   description: "How {{ game.name }} by IBG Studios handles your information."
 ---
-{%- if game.privacyUrl %}
+{%- if game.privacyPage %}
+<div class="wrap prose section">
+  <p class="eyebrow"><a href="/privacy/">Privacy</a></p>
+  <h1 class="display-l">{{ game.name }} privacy policy</h1>
+  {% include "policies/" + game.slug + ".njk" %}
+</div>
+{%- elif game.privacyUrl %}
 <div class="wrap prose section">
   <h1 class="display-l">{{ game.name }} privacy policy</h1>
   <p>This policy has moved to <a href="{{ game.privacyUrl }}">{{ game.privacyUrl }}</a>.</p>

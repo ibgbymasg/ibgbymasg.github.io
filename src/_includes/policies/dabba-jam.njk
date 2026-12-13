@@ -1,0 +1,22 @@
+<p class="fine">Effective {{ site.privacyLastUpdated }} · replaces the version of 8 November 2026</p>
+<p>This policy explains what <strong>Dabba Jam: Lunchbox Puzzle</strong> (the Android app <code>com.ibgstudios.dabbajam</code>) does with information, and the choices you have. The game is made by IBG Studios, {{ site.location }}.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>No account and no sign-in. We never ask for your name, email or phone number.</li>
+  <li>Your progress stays on your phone. We do not receive it.</li>
+  <li>The free game shows ads through Google AdMob, which uses your advertising ID.</li>
+  <li>Remove Ads is a one-time purchase handled by Google Play. We never see payment details.</li>
+  <li>We do not sell your personal information.</li>
+</ul>
+
+<h2>Information kept on your phone</h2>
+<p>Your levels, stars, coins, boosters, skins and settings are saved on your phone and are not sent to us. Uninstalling the game or clearing its storage deletes them.</p>
+
+{% set adsLine = "The free game shows optional rewarded ads, which you choose to watch for boosters or coins, and an occasional full-screen ad between levels." %}{% set consentPath = "Settings › Privacy choices" %}{% set appSetId = false %}
+{% include "policies/_ads.njk" %}
+
+<h2>Purchases (Google Play)</h2>
+<p>Remove Ads is a one-time in-app purchase processed by Google Play under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>. The game only checks whether it was bought, so it can turn off the ads between levels. We never see your card or payment details.</p>
+
+{% include "policies/_common-end.njk" %}

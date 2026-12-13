@@ -14,7 +14,7 @@
     "_note": "Paste the form action URL from Brevo (Contacts > Forms > your form > Share > HTML code: the action=\"...\" value, it looks like https://xxxx.sibforms.com/serve/XXXX). Leave empty and the form shows as 'opening soon'.",
     "betaAttribute": "BETA_TESTER"
   },
-  "privacyLastUpdated": "5 December 2026",
+  "privacyLastUpdated": "13 December 2026",
   "founded": "2026",
   "location": "India",
   "socialImage": "/assets/img/brand/og-default.png",
