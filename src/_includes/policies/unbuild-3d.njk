@@ -1,11 +1,12 @@
-<p class="fine">Effective 20 December 2026 · replaces the version of 13 December 2026</p>
+<p class="fine">Effective 20 December 2026 · replaces the version of 14 November 2026</p>
 <p>This policy explains what <strong>Unbuild 3D: Tap Block Puzzle</strong> (the Android app <code>com.ibgstudios.unbuild3d</code>) does with information, and the choices you have. The game is made by IBG Studios, {{ site.location }}.</p>
 
 <h2>The short version</h2>
 <ul>
   <li>No account and no sign-in. We never ask for your name, email or phone number.</li>
-  <li>Your progress stays on your phone. Nothing is sent to us automatically.</li>
+  <li>Your progress and settings stay on your phone.</li>
   <li>The game shows ads through Google AdMob, which uses your advertising ID.</li>
+  <li>Gameplay and crash statistics go to GameAnalytics, to help us fix crashes and improve levels. They are never used for ads.</li>
   <li>Optional purchases, such as Remove Ads and the Starter pack, are handled by Google Play. We never see payment details.</li>
   <li>We do not sell your personal information.</li>
 </ul>
@@ -13,12 +14,23 @@
 <h2>Information kept on your phone</h2>
 <p>Your progress (levels cleared, stars, coins, unlocked vehicles and skies) and settings (sound, music, haptics, reduced motion, high contrast) are saved on your phone. Uninstalling the game or clearing its data deletes them.</p>
 <h3>Optional playtest log</h3>
-<p>The game keeps a playtest log on your phone to help us balance levels. It holds a random tester code made on your phone, your phone model, Android version, graphics chip, screen size, app version, and per-level results (time, taps, mistakes, hints used and frame rate). It contains no name, email or account. It leaves your phone only if you tap "Copy playtest log" in Settings and send it to us yourself. We delete logs we receive once they have helped improve the game, or within 30 days if you ask.</p>
+<p>The game keeps a playtest log on your phone to help us balance levels. It holds a random tester code made on your phone, your phone model, Android version, graphics chip, screen size, app version, and per-level results (time, taps, mistakes, hints used and frame rate). It contains no name, email or account. It is never sent automatically: it leaves your phone only if you tap "Copy playtest log" in Settings and send it to us yourself. We use it only to fix bugs and balance difficulty, and we delete logs we receive once they have done that, or within 30 days if you ask.</p>
 
 {% set adsLine = "The game shows optional rewarded ads, which you choose to watch for a hint, an extra heart, a ballast move or an unlock, and an occasional full-screen ad between levels." %}{% set consentPath = "Settings" %}{% set appSetId = false %}
 {% include "policies/_ads.njk" %}
 
+<h2>Gameplay and crash statistics (GameAnalytics)</h2>
+<p>To understand how the game is played, find crashes and slow phones, and improve levels, the game sends statistics to <a href="https://gameanalytics.com/privacy" rel="noopener">GameAnalytics</a>:</p>
+<ul>
+  <li>gameplay events, such as levels started, won, failed or left, stars, boosts, revives and whether an ad was shown,</li>
+  <li>device and app data, such as phone model, Android version, app version, frame rate, memory, crashes and errors, and session length,</li>
+  <li>identifiers: a random GameAnalytics ID, your advertising ID and your app set ID,</li>
+  <li>your country, worked out from your IP address. Precise location is never collected.</li>
+</ul>
+<p>This data is encrypted in transit, is not sold and is not used for ads. To have your GameAnalytics data deleted, write to us.</p>
+
 <h2>Purchases (Google Play)</h2>
 <p>Optional in-app purchases, such as Remove Ads (a one-time purchase) and the Starter pack, are processed by Google Play under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>. Remove Ads turns off the automatic ads. The game receives only a confirmation of the purchase, so it can unlock what you bought. We never see your card or payment details.</p>
 
+{% set sharedWith = 'Google (AdMob and Google Play) and GameAnalytics' %}{% set securityWith = 'Google and GameAnalytics' %}{% set extraRights = 'We delete GameAnalytics data and playtest logs you sent us on request (logs within 30 days). ' %}
 {% include "policies/_common-end.njk" %}
