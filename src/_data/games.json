@@ -12,14 +12,15 @@
       "Merge"
     ],
     "accent": "#FF9F1C",
-    "oneLine": "Drop and merge sweets to pack each customer's box.",
-    "about": "Drop sweets into the box and merge matching ones into something finer. Walk the Halwai Journey, one road of 100 levels across 10 festive chapters, where every customer wants a different box and each chapter ends with a boss customer. When the road is done, Endless mode keeps the counter open.",
+    "oneLine": "Drop and merge sweets, pack each order and restore Dadaji's shop.",
+    "about": "Drop sweets into the box, and two of the same squish into a bigger one. Every customer wants a different order, and it has to fit. Follow one story through 300 levels across 12 chapters, each with a new twist and a boss customer at the end, and spend your stars to restore Dadaji's shop, kitchen, street front and Mela stall.",
     "features": [
-      "100 levels across 10 chapters on the Halwai Journey map, each replayable for 3 stars",
-      "Customer orders, golden sweets, combo chains and a boss customer at the end of every chapter",
-      "Endless mode, daily missions, a play streak and a sweets album to fill",
-      "Google Play Games achievements, an Endless leaderboard and cloud save",
-      "Plays offline, with no account",
+      "300 levels across 12 chapters, with a new twist in each and a boss customer at the end",
+      "Sweets that roll, bounce, squash and stack; fewer drops earn more stars",
+      "Stars restore and decorate the shop, the kitchen, the street front and a Mela stall",
+      "20 sweets to collect in the Sweets album, each with its story",
+      "A daily gift, a play streak and three daily missions; Hint, Swap and Tongs helpers",
+      "Plays offline with no lives or timers; Google Play Games cloud save keeps your progress",
       "Rewarded ads are always your choice, and one purchase turns off the ads between levels"
     ],
     "playUrl": "https://play.google.com/store/apps/details?id=com.mithaibox.game",
@@ -32,18 +33,18 @@
       "crashReports": "Uses Google Play Games saved games. See the full policy."
     },
     "art": {
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaAEtrzzonzmnMBhXbgWa_uFf_2Db8dFHCt58K-jnXzkVSSPct2a-d2D8-wtiQWBkAVvJZDYRRcQlfOOAP-XYwv1cx1_Xk=s256",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb99VCUVOGAZV9H6gMo9vdkIA-WxRGT3fI3Y-UGd4xvFvFqL1oW9w0-EHCNUawr1U2lk4TIxFU9JtosseEldYDmNp43YHU=s256",
       "key-art": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJiUw3RGCbBvCmg9oHZeZ12m9HoCav1gSHJWH3dY8hb7B4i6GkjXV7HmKF0sgkFEbZ-GgVMYScSBqFf_lcaZ-qstob9Y=w1200",
       "banner": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJiUw3RGCbBvCmg9oHZeZ12m9HoCav1gSHJWH3dY8hb7B4i6GkjXV7HmKF0sgkFEbZ-GgVMYScSBqFf_lcaZ-qstob9Y=w2048",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaPzFucl7-xcRdHBwWI1hMlO3wCv6vpyf9Z2lJ4JscjKQ1ti1Cn_RSjBvBA_YT77GCGTl5t3PsA5no8ge3DzK3HdmXJgg=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZL_uIhszpxEmHQAl4RksxI9ZhZqAHa3prEor9XuDZBY0byzD9DAECDz2TT0H0PNVA792RYhOEnyvtJMhl68oujO50org=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbAu1GUkyv0Euy9WRN_Y9VZEwqpw4lVPdMgfxVFk-PZYkHPA8Pb5o6Q3t5tVogpjReMj6DUKOIrvxoEsnIKSbG6DQwku0g=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaPv3SAtP4KppTWcgKHPpX04jGAZBJsylljvyEIYT6uUkPgIm8cCZwXZcUpJfmyK6SyNnSROS4Zm5TH0gDe0l4l0L7hhB0=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbPDG6-UHaP4WRjv7B77TGJjQapHiSoMRI6BBJGYFJxl1YZINYxYv6xZs2v7sfCihtu1KHXNBhbOuG3O52w0dOxpB2maQ=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ2oYGTZsaKR4euvY4FXMi82eRw2CIAJrVXg95bLk9jHjzrNIfbHljzmKO_Y_qGD7sQurw7710k2m91R9S5dk0dtnQaanQ=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb2xrGRCYHNQkM2aY5qX01RhhJyip4KKHIivdDW-v8euA4zCkcX1tYygZ71K7bjdtdhkcvopnVAsaCjWmpXL-GgjoRWcw=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYWOYkIBHwB-q6DyT6mhY8hM0dPMTMxJHH5L4d8Kygb4nVAdYzB-NrCztjdJNvP8fiFE8ATozJeTBoHM79Fsj_KkupOUt9P=h760"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbPhdMIL0idNnhE7inxsIlmATYYFTu9M3-ZGdLHqiAT7-03Q7gjGTVaFhBwMC22BY5OKxrQ_CX3ngeKcnbzARkc7bs0XlGo=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZTSFLqKPqWJLGaUBHESJQEUKGoez6mZrVCpCefJVQy4xyBSPpnDIN0OPkpzgFjZlvQAK99I_Ucp3irivMAoPmiaYO__a83=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphag2b51hWBM2QZgx_alrrFibg7tJGO-nPuq0WkoSgQG3tKH2oHs5d6OJ50eu4Kv5zwgZHqEwOFu_YGMf4-KKkkG9LV2oTc=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYKWgCiPOnzm1JvAuVUvvP8Nx2-HyZOvi15qWXRBwT-wzyIJkdgcwzR3tYEegsngHevQHWHTNwG7M_gENxcC6J7ot9C8A=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaeWarob9ZfqJvb3ub8pZpaBOwAYyKWTCuwUp_JutdJpzNczThzVzfBaZbARAv_34Rt58ISHo_GmNnkBVV5ArOJ2d582G7r=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphah4qZwrPGP-vNtLugrjh6BOBO4G84E0k-tn8l5CRvGFykP-vAofarTZedjwijWUM6KuwxAYVJP0E8rKE3rie45V9pi-R4=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbMqEAZoV3huB_Jj8bcbOQO2Y0KTXyFJtyy40eCnpTZxNKx-7qnxvBCYJBOHdcRwa4Pvz0_PcU7I1RREwPEUa0-F1-pgmya=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZavHHShfguTNgKg_gt0s1vr9BzdRQq6r1uU9TBcBZrCzOfuZpDb8-FWmXGlL4XUFao_9b8-WzMjNq7PzAr6W0C3M4IX6Pe=h760"
       ]
     },
     "_art_note": "Art is loaded from the Google Play listing. If you change the listing images, update these links.",
@@ -55,7 +56,21 @@
     },
     "privacyPage": true,
     "privacyUrlLegacy": "/mithai-box/privacy.html",
-    "privacyUrlGoogleSites": "https://sites.google.com/view/mithaibox/home"
+    "privacyUrlGoogleSites": "https://sites.google.com/view/mithaibox/home",
+    "facts": [
+      {
+        "n": "300",
+        "l": "levels across 12 chapters"
+      },
+      {
+        "n": "20",
+        "l": "sweets to collect"
+      },
+      {
+        "n": "Offline",
+        "l": "no lives, no timers"
+      }
+    ]
   },
   {
     "slug": "dabba-jam",
@@ -147,7 +162,7 @@
       "Hints, X-ray and star goals, plus colour-blind and reduce-motion options",
       "Block skins, skies and vehicles to collect in your Garage, with a daily puzzle and quests",
       "Plays offline, with no account",
-      "No full-screen ads in the first 20 levels; Remove Ads is a one-time purchase"
+      "Fewer ads in the early levels; Remove Ads is a one-time purchase"
     ],
     "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.unbuild3d",
     "packageId": "com.ibgstudios.unbuild3d",
@@ -198,11 +213,12 @@
     "oneLine": "Tap the top string and set the kites free.",
     "about": "Tap the string lying on top and watch it zip away. Free every tangled line and the kites rise over the rooftops. Manjha is a calm untangle puzzle with one fair rule: a string lifts only when nothing lies over it.",
     "features": [
-      "300 untangle puzzles across 12 kite cities, from Purani Dilli to Udaipur",
-      "No luck and no hidden pieces: every board is solved by looking",
-      "The Daily Knot, a fresh logic puzzle every day",
+      "325 untangle puzzles across 13 kite cities, from Purani Dilli to Jodhpur",
+      "No luck and no hidden pieces: every board is solved by looking, and hold a string to trace its path",
+      "Pegged strings, numbered kites, knotted pairs, colour reels and rival black-kite boards",
+      "Five kites to earn in every city for your kite album, and the Daily Knot every day",
       "Plays offline, with no energy, no lives and no account",
-      "Ads for a revive are your choice, Remove Ads is a one-time purchase, and kite packs never help you win"
+      "Rewarded ads are your choice; Manjha Premium is a one-time purchase that turns off the ads between levels, and kite packs never help you win"
     ],
     "playUrl": "https://play.google.com/store/apps/details?id=com.ibgstudios.manjha",
     "packageId": "com.ibgstudios.manjha",
@@ -220,7 +236,7 @@
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphajxo5ZwYEWa-odK0IrQuwcipLU1rmpujMP8rCaot1aqYDRy_HeAoWQDtopnWla7oS8XD84uv5AUvEVSYoAK5U9GnQKP00=h760",
         "https://play-lh.googleusercontent.com/pcsb/AEecphYSLA01IzXfrXt-Ueg_8NXlSFL1WZCWSO-Wx8Y10hfu-DJH7uLygoKjN4VNDg2D9xTKH8gWg_Frq-m-OH2CqlulRYBKDPs=h760",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY3oYECQ4L7EOzzcnEO6ywUm2z8flNcaUvGApRvMyP21bDvnecHgRBFNHhdOJ4GQI9Lbk3iJAzYwUCsoX5ewSqvVqqZjF0=h760",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaP3JDploO1vdohPoyOE_llMNdh5G4bEM-0xypV5IasXri1I3B6siyUgFuGyM9sPkl0i59CIMetYcF8-yzdZx6HTWuZzhA=h760",
         "https://play-lh.googleusercontent.com/pcsb/AEecphY0MIsfjnZFOriSWvJi4yfqbDCVol2h8BE039bBlsnc06CeK0aqzReBt5ImSD4qlvNXRfuqY6VcsI-NU2S7cc8cFi7jVEc=h760",
         "https://play-lh.googleusercontent.com/pcsb/AEecpha3WVwaRdl2jSWjlMnVqjMeApb_FQiAPJYuNAM-_PERKhKzJ286RJ8XgbN168O0Ug9kQUpQ1GWA4W2hF-vJyYHJHIVRV2I=h760",
         "https://play-lh.googleusercontent.com/pcsb/AEecphYQ9NHmIH2QDsYUN7JaeaksBNF0NU3VnVqKmbTTZaqW_gV0vDNBYFMwXkSuZDI0O4_1HGQ_Rfqs0_g10YszD2CJ1qgTfRA=h760",
@@ -238,12 +254,12 @@
     "focus": true,
     "facts": [
       {
-        "n": "300",
+        "n": "325",
         "l": "untangle puzzles"
       },
       {
-        "n": "12",
-        "l": "kite cities, Purani Dilli to Udaipur"
+        "n": "13",
+        "l": "kite cities, Purani Dilli to Jodhpur"
       },
       {
         "n": "Daily",
