@@ -306,9 +306,9 @@
     }
   },
   {
-    "slug": "cradhforge",
-    "name": "Cradhforge",
-    "storeTitle": "Cradhforge: [store descriptor]",
+    "slug": "crashforge",
+    "name": "Crashforge",
+    "storeTitle": "Crashforge: [store descriptor]",
     "show": true,
     "status": "soon",
     "shelf": "Puzzle",
@@ -336,9 +336,9 @@
     }
   },
   {
-    "slug": "brimfull",
-    "name": "Brimfull",
-    "storeTitle": "Brimfull: [store descriptor]",
+    "slug": "brimful",
+    "name": "Brimful",
+    "storeTitle": "Brimful: [store descriptor]",
     "show": true,
     "status": "soon",
     "shelf": "Puzzle",
