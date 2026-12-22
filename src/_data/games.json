@@ -308,16 +308,48 @@
   {
     "slug": "crashforge",
     "name": "Crashforge",
-    "storeTitle": "Crashforge: [store descriptor]",
+    "storeTitle": "Crashforge: [store title not decided]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Physics",
+    "tags": [
+      "Physics",
+      "Demolition"
+    ],
+    "accent": "#F59F00",
+    "oneLine": "A miniature demolition game: find a building's weak points, swing the wrecking ball, and watch it come down.",
+    "about": "Crashforge is a miniature demolition game. Study a building, find its weak points, swing the crane's wrecking ball, and watch it come down.",
+    "features": [],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    },
+    "shop": {
+      "awning": "#F59F00",
+      "wall": "#3F3F46",
+      "glass": "#FFF3BF",
+      "kind": "Demolition yard"
+    }
+  },
+  {
+    "slug": "brimful",
+    "name": "Brimful",
+    "storeTitle": "Brimful: [store title not decided]",
     "show": true,
     "status": "soon",
     "shelf": "Puzzle",
     "tags": [
-      "Puzzle"
+      "Timing",
+      "Casting"
     ],
     "accent": "#FF9F1C",
-    "oneLine": "[ONE LINE FROM MASG]",
-    "about": "[ABOUT FROM MASG]",
+    "oneLine": "Pour glowing molten metal into moulds with one thumb, and stop at the exact moment the cast is full without spilling a drop.",
+    "about": "Brimful is a miniature foundry. Tilt the crucible with one thumb, pour glowing metal into sand and steel moulds, and stop at the exact moment the cast is full, without spilling a drop.",
     "features": [],
     "playUrl": "",
     "packageId": "",
@@ -330,39 +362,9 @@
     },
     "shop": {
       "awning": "#E8590C",
-      "wall": "#7C2D12",
+      "wall": "#292524",
       "glass": "#FFE8C7",
-      "kind": "[shop kind]"
-    }
-  },
-  {
-    "slug": "brimful",
-    "name": "Brimful",
-    "storeTitle": "Brimful: [store descriptor]",
-    "show": true,
-    "status": "soon",
-    "shelf": "Puzzle",
-    "tags": [
-      "Puzzle"
-    ],
-    "accent": "#19C6B4",
-    "oneLine": "[ONE LINE FROM MASG]",
-    "about": "[ABOUT FROM MASG]",
-    "features": [],
-    "playUrl": "",
-    "packageId": "",
-    "youtubeId": "",
-    "screenshots": 5,
-    "privacy": {
-      "admob": true,
-      "playBilling": true,
-      "crashReports": "[CHECK]"
-    },
-    "shop": {
-      "awning": "#12B886",
-      "wall": "#0B5E54",
-      "glass": "#D3F9EE",
-      "kind": "[shop kind]"
+      "kind": "Foundry"
     }
   },
   {
