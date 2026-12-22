@@ -306,10 +306,70 @@
     }
   },
   {
+    "slug": "cradhforge",
+    "name": "Cradhforge",
+    "storeTitle": "Cradhforge: [store descriptor]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle"
+    ],
+    "accent": "#FF9F1C",
+    "oneLine": "[ONE LINE FROM MASG]",
+    "about": "[ABOUT FROM MASG]",
+    "features": [],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    },
+    "shop": {
+      "awning": "#E8590C",
+      "wall": "#7C2D12",
+      "glass": "#FFE8C7",
+      "kind": "[shop kind]"
+    }
+  },
+  {
+    "slug": "brimfull",
+    "name": "Brimfull",
+    "storeTitle": "Brimfull: [store descriptor]",
+    "show": true,
+    "status": "soon",
+    "shelf": "Puzzle",
+    "tags": [
+      "Puzzle"
+    ],
+    "accent": "#19C6B4",
+    "oneLine": "[ONE LINE FROM MASG]",
+    "about": "[ABOUT FROM MASG]",
+    "features": [],
+    "playUrl": "",
+    "packageId": "",
+    "youtubeId": "",
+    "screenshots": 5,
+    "privacy": {
+      "admob": true,
+      "playBilling": true,
+      "crashReports": "[CHECK]"
+    },
+    "shop": {
+      "awning": "#12B886",
+      "wall": "#0B5E54",
+      "glass": "#D3F9EE",
+      "kind": "[shop kind]"
+    }
+  },
+  {
     "slug": "megh",
     "name": "Megh",
     "storeTitle": "Megh: [store descriptor]",
-    "show": true,
+    "show": false,
     "status": "soon",
     "shelf": "Puzzle",
     "tags": [
@@ -344,7 +404,7 @@
     "slug": "akshar-logic",
     "name": "Akshar Logic",
     "storeTitle": "Akshar Logic: [store descriptor]",
-    "show": true,
+    "show": false,
     "status": "soon",
     "shelf": "Learning",
     "tags": [
